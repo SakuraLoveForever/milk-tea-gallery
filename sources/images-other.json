@@ -1,0 +1,192 @@
+{
+  "entries": [
+    {
+      "entryId": "jg0czq-2",
+      "images": [],
+      "missingReason": "未找到评分表所指贡茶分支的精确椰果奶茶图片。公开结果包含多个贡茶品牌分支及其他品牌椰果奶茶，未采用。"
+    },
+    {
+      "entryId": "jg0czq-3",
+      "images": [],
+      "missingReason": "公开找到Gong Cha海外抹茶奶茶用户分享，但源表仅写贡茶，分支与配方对应关系尚未核实，未将海外同名图冒充本款。"
+    },
+    {
+      "entryId": "jg0czq-4",
+      "images": [],
+      "missingReason": "未找到贡茶芝士多肉葡萄奶盖的精确匹配证据。搜索结果出现见茶山/Jian Cha、Tinctea和Gong Cha其他葡萄系列，均未采用。"
+    },
+    {
+      "entryId": "jg0czq-5",
+      "images": [],
+      "missingReason": "公开结果多为熊猫奶盖、熊猫奶茶或不同贡茶分支；未核实原表熊猫奶茶奶盖的精确商品对应，不采用相近品名图。"
+    },
+    {
+      "entryId": "we2nt8-2",
+      "images": [],
+      "missingReason": "公开点评页有1号综合仙草相关标签，携程正文明确的是1号招牌仙草冻，尚无可下载并精确对应1号综合仙草冻的图片证据。未用其他烧仙草代替。"
+    },
+    {
+      "entryId": "we2nt8-3",
+      "images": [],
+      "missingReason": "携程森山仙草门店菜单列有绿豆仙草奶茶，但未取得与该菜名绑定的可核实商品图片，未采用菜单中其他仙草冻图。"
+    },
+    {
+      "entryId": "in2hm0-2",
+      "images": [
+        {
+          "localPath": "assets/drinks/other/in2hm0-2-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/xi-gua-bo-bo-25358",
+          "originalUrl": "https://cdn-online.shuxinyc.com/basic-information/picture/1095773997514813440西瓜啵啵.png",
+          "sourceTitle": "茶百道 西瓜啵啵 商品目录",
+          "sourceKind": "media",
+          "matchedProduct": "西瓜啵啵",
+          "alt": "茶百道西瓜啵啵商品图（第三方目录收录）",
+          "verified": true,
+          "width": 1125,
+          "height": 897,
+          "verificationNote": "源页JSON-LD的产品名及品牌与评分记录精确匹配；已人工查看下载图，无个人订单信息，2026-12-03。"
+        }
+      ],
+      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+    },
+    {
+      "entryId": "k7qook-2",
+      "images": [
+        {
+          "localPath": "assets/drinks/other/k7qook-2-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/xi-gua-ye-ye-8",
+          "originalUrl": "https://images.qmai.cn/s201424/2026/11/30/e6fc3ccd4a8271085e.jpg",
+          "sourceTitle": "沪上阿姨 西瓜椰椰 商品目录",
+          "sourceKind": "media",
+          "matchedProduct": "西瓜椰椰",
+          "alt": "沪上阿姨西瓜椰椰商品图",
+          "verified": true,
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+    },
+    {
+      "entryId": "k7qook-3",
+      "images": [],
+      "missingReason": "公开结果为西米椰果奶茶、血糯米波波椰果奶茶等更具体的其他款式，未确认与源表椰果奶茶完全相同，未采用。"
+    },
+    {
+      "entryId": "jy1831-2",
+      "images": [
+        {
+          "localPath": "assets/drinks/other/jy1831-2-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/bo-ya-jue-xian",
+          "originalUrl": "https://images.qmai.cn/s49006/2026/10/30/2edcf011601543ebee.jpg",
+          "sourceTitle": "霸王茶姬 伯牙绝弦 商品目录",
+          "sourceKind": "media",
+          "matchedProduct": "伯牙绝弦",
+          "alt": "霸王茶姬伯牙绝弦商品图",
+          "verified": true,
+          "width": 3200,
+          "height": 1800
+        }
+      ],
+      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+    },
+    {
+      "entryId": "mwc4yb-2",
+      "images": [
+        {
+          "localPath": "assets/drinks/other/mwc4yb-2-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/coco-nai-cha",
+          "originalUrl": "https://coco-pro.oss-cn-shanghai.aliyuncs.com/menu/pic/649863f2-876a-4632-9af7-2b15def59020.jpg",
+          "sourceTitle": "CoCo都可 CoCo奶茶 商品目录",
+          "sourceKind": "media",
+          "matchedProduct": "CoCo奶茶",
+          "alt": "CoCo都可CoCo奶茶商品图",
+          "verified": true,
+          "width": 208,
+          "height": 208
+        }
+      ],
+      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+    },
+    {
+      "entryId": "pd538k-2",
+      "images": [
+        {
+          "localPath": "assets/drinks/other/pd538k-2-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/yang-zhi-gan-lu-6",
+          "originalUrl": "https://images.qmai.cn/s27088/2026/06/11/cd39b98ef810a8d8b1.jpg",
+          "sourceTitle": "快乐番薯 杨枝甘露 商品目录",
+          "sourceKind": "media",
+          "matchedProduct": "杨枝甘露",
+          "alt": "快乐番薯杨枝甘露商品图（第三方目录收录）",
+          "verified": true,
+          "width": 800,
+          "height": 450,
+          "verificationNote": "源页JSON-LD的产品名及品牌与评分记录精确匹配；已人工查看下载图，无个人订单信息，2026-12-03。"
+        }
+      ],
+      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+    },
+    {
+      "entryId": "02nqk7-2",
+      "images": [],
+      "missingReason": "对柚小宁手锤西瓜茶及品牌西瓜关键词的有界公开检索未取得可核实精确商品图；未用其他品牌西瓜茶代替。"
+    },
+    {
+      "entryId": "ijhxkf-2",
+      "images": [
+        {
+          "localPath": "assets/drinks/other/ijhxkf-2-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/xi-gua-cui-bo-bo-cui-chun-feng",
+          "originalUrl": "https://images.qmai.cn/s202049/2025/07/09/1979a3015699a11765.jpg",
+          "sourceTitle": "萃春疯 西瓜脆啵啵 商品目录",
+          "sourceKind": "media",
+          "matchedProduct": "西瓜脆啵啵",
+          "alt": "萃春疯西瓜脆啵啵商品图（第三方目录收录）",
+          "verified": true,
+          "width": 800,
+          "height": 450,
+          "verificationNote": "源页JSON-LD的产品名及品牌与评分记录精确匹配；已人工查看下载图，无个人订单信息，2026-12-03。"
+        }
+      ],
+      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+    },
+    {
+      "entryId": "ijhxkf-3",
+      "images": [
+        {
+          "localPath": "assets/drinks/other/ijhxkf-3-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/chun-feng-nai-lv",
+          "originalUrl": "https://images.qmai.cn/s202049/2025/08/08/f6519e914871bf8ef8.jpg",
+          "sourceTitle": "萃春疯 春疯奶绿 商品目录",
+          "sourceKind": "media",
+          "matchedProduct": "春疯奶绿",
+          "alt": "萃春疯春疯奶绿商品图（第三方目录收录）",
+          "verified": true,
+          "width": 800,
+          "height": 450,
+          "verificationNote": "源页JSON-LD的产品名及品牌与评分记录精确匹配；已人工查看下载图，无个人订单信息，2026-12-03。"
+        }
+      ],
+      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+    },
+    {
+      "entryId": "oh4026-2",
+      "images": [
+        {
+          "localPath": "assets/drinks/other/oh4026-2-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/duo-rou-qing-ti",
+          "originalUrl": "https://go.cdn.heytea.com/storage/product/2025/10/23/0ea0aa591eff4fbaaa7cf035e09039f5.jpg",
+          "sourceTitle": "喜茶 多肉青提 商品目录",
+          "sourceKind": "media",
+          "matchedProduct": "多肉青提",
+          "alt": "喜茶多肉青提商品图",
+          "verified": true,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+    }
+  ]
+}

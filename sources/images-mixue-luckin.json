@@ -1,0 +1,528 @@
+{
+  "entries": [
+    {
+      "entryId": "m0huqo-2",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-2-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/xue-wang-da-sheng-dai-cao-mei-wei",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20260914/f2a547ffe63943759fbc23155354d3bc.png",
+          "sourceTitle": "雪王大圣代（草莓味）热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 雪王大圣代（草莓）",
+          "alt": "蜜雪冰城 雪王大圣代（草莓） 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-2-user.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:雪王大圣代草莓（2024年11月3日）.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/雪王大圣代草莓（2024年11月3日）.jpg",
+          "sourceTitle": "雪王大圣代草莓（2024年11月3日） - Wikimedia Commons",
+          "sourceKind": "user",
+          "matchedProduct": "蜜雪冰城 雪王大圣代（草莓）",
+          "alt": "蜜雪冰城 雪王大圣代（草莓） 草莓大圣代实拍，作者メイド理世",
+          "verified": true,
+          "width": 3024,
+          "height": 4032,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "メイド理世 / Wikimedia Commons / CC BY-SA 4.0；原文件未修改"
+        }
+      ],
+      "missingReason": "缺1张。已核验大陆商品目录图和Commons草莓口味实拍；测评文章中的黑糖珍珠圣代已排除。"
+    },
+    {
+      "entryId": "m0huqo-3",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-3-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/mi-tao-si-ji-chun",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20260721/11f8875e1cd649ea82475ca7943e3067.png",
+          "sourceTitle": "蜜桃四季春热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 蜜桃四季春",
+          "alt": "蜜雪冰城 蜜桃四季春 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-3-hk.webp",
+          "sourcePage": "https://mixue.hk/",
+          "originalUrl": "https://assets.mixue.hk/products/01-fresh_fruit_tea/07-peach_jade_oolong_1400.webp",
+          "sourceTitle": "Mixue 香港地区同名商品菜单（经营主体未独立验证）",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 蜜桃四季春",
+          "alt": "蜜雪冰城 蜜桃四季春 香港菜单同名商品宣传图（地区包装可能不同；来源经营主体未独立验证）",
+          "verified": true,
+          "width": 1400,
+          "height": 1000
+        }
+      ],
+      "missingReason": "缺1张。已核验大陆目录与香港地区不同宣传构图；媒体测评候选实际为棒打鲜橙，已排除。"
+    },
+    {
+      "entryId": "m0huqo-4",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-4-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/zhi-shi-pu-tao-mi-xue-bing-cheng",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20261103/1182707e868a460290e4914cfcc1b817.jpg",
+          "sourceTitle": "芝士葡萄热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 芝士葡萄",
+          "alt": "蜜雪冰城 芝士葡萄 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "missingReason": "缺2张。仅核验大陆目录主图；海外结果为新加坡芝士葡萄，未在本轮完成源页面和下载核验。"
+    },
+    {
+      "entryId": "m0huqo-5",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-5-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/bing-xian-ning-meng-shui-6",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20261010/f43c8236f9eb4ffcaae5a5a64db13a08.png",
+          "sourceTitle": "冰鲜柠檬水热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 冰鲜柠檬水",
+          "alt": "蜜雪冰城 冰鲜柠檬水 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-5-official.jpg",
+          "sourcePage": "https://www.mxbc.com/product_strength.html",
+          "originalUrl": "https://oss.mxbc.com/uploads/images/202509/4dd245e6775dafd188df1c40f1a071ed.jpg",
+          "sourceTitle": "蜜雪冰城官网·产品实力",
+          "sourceKind": "official",
+          "matchedProduct": "蜜雪冰城 冰鲜柠檬水",
+          "alt": "蜜雪冰城 冰鲜柠檬水 官网场景宣传图",
+          "verified": true,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-5-hk.webp",
+          "sourcePage": "https://mixue.hk/",
+          "originalUrl": "https://assets.mixue.hk/products/01-fresh_fruit_tea/04-iced_fresh_lemonade_1400.webp",
+          "sourceTitle": "Mixue 香港地区同名商品菜单（经营主体未独立验证）",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 冰鲜柠檬水",
+          "alt": "蜜雪冰城 冰鲜柠檬水 香港菜单同名商品宣传图（地区包装可能不同；来源经营主体未独立验证）",
+          "verified": true,
+          "width": 1400,
+          "height": 1000
+        }
+      ],
+      "missingReason": ""
+    },
+    {
+      "entryId": "m0huqo-6",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-6-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/qing-ti-rou-duo-duo",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20250623/db8aee81583d425daf6f9c8bd5ec9f2c.jpg",
+          "sourceTitle": "青提肉多多热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 青提肉多多",
+          "alt": "蜜雪冰城 青提肉多多 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "missingReason": "缺2张。仅核验大陆目录青提图；搜索返回大量葡萄肉多多、AI青提海报，已排除。团购页有候选，本轮未下载核验。"
+    },
+    {
+      "entryId": "m0huqo-7",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-7-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/mo-li-nai-lv-8",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20260721/dcec402703e4442c90563b1c9e4bc050.png",
+          "sourceTitle": "茉莉奶绿热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 茉莉奶绿",
+          "alt": "蜜雪冰城 茉莉奶绿 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-7-official.jpg",
+          "sourcePage": "https://www.mxbc.com/product_strength.html",
+          "originalUrl": "https://oss.mxbc.com/uploads/images/202509/4ababb2e61ee4108f261e26acd12a176.jpg",
+          "sourceTitle": "蜜雪冰城官网·产品实力",
+          "sourceKind": "official",
+          "matchedProduct": "蜜雪冰城 茉莉奶绿",
+          "alt": "蜜雪冰城 茉莉奶绿 官网场景宣传图",
+          "verified": true,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-7-hk.webp",
+          "sourcePage": "https://mixue.hk/",
+          "originalUrl": "https://assets.mixue.hk/products/02-classic_milk_tea/09-jasmine_milk_green_tea-v2_1400.webp",
+          "sourceTitle": "Mixue 香港地区同名商品菜单（经营主体未独立验证）",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 茉莉奶绿",
+          "alt": "蜜雪冰城 茉莉奶绿 香港菜单同名商品宣传图（地区包装可能不同；来源经营主体未独立验证）",
+          "verified": true,
+          "width": 1400,
+          "height": 1000
+        }
+      ],
+      "missingReason": ""
+    },
+    {
+      "entryId": "m0huqo-8",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-8-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/mi-tao-gan-lu-1",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20260808/4c48d369c5df498ebb00ec659adc33c2.png",
+          "sourceTitle": "蜜桃甘露热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 蜜桃甘露",
+          "alt": "蜜雪冰城 蜜桃甘露 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-8-hk.webp",
+          "sourcePage": "https://mixue.hk/",
+          "originalUrl": "https://assets.mixue.hk/products/03-light_milk_tea_series/02-peach_nectar_1400.webp",
+          "sourceTitle": "Mixue 香港地区同名商品菜单（经营主体未独立验证）",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 蜜桃甘露",
+          "alt": "蜜雪冰城 蜜桃甘露 香港菜单同名商品宣传图（地区包装可能不同；来源经营主体未独立验证）",
+          "verified": true,
+          "width": 1400,
+          "height": 1000
+        }
+      ],
+      "missingReason": "缺1张。大陆目录与香港同名菜单已核验；图片搜索主要返回杨枝甘露和蜜桃冰淇淋，已排除。"
+    },
+    {
+      "entryId": "m0huqo-9",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-9-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/ye-guo-nai-cha-12",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20250517/c8d2d84a50f5425ba14b65b4eee62af5.jpg",
+          "sourceTitle": "椰果奶茶热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 椰果奶茶",
+          "alt": "蜜雪冰城 椰果奶茶 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-9-hk.webp",
+          "sourcePage": "https://mixue.hk/",
+          "originalUrl": "https://assets.mixue.hk/products/02-classic_milk_tea/05-coconut_jelly_milk_tea_1400.webp",
+          "sourceTitle": "Mixue 香港地区同名商品菜单（经营主体未独立验证）",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 椰果奶茶",
+          "alt": "蜜雪冰城 椰果奶茶 香港菜单同名商品宣传图（地区包装可能不同；来源经营主体未独立验证）",
+          "verified": true,
+          "width": 1400,
+          "height": 1000
+        }
+      ],
+      "missingReason": "缺1张。大陆目录与香港同名菜单已核验；未找到第三张可确认的独立同款画面。"
+    },
+    {
+      "entryId": "m0huqo-10",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-10-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/man-bei-bai-xiang-guo-7",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20260918/463b644fcf28470891bad4d3e698e6bb.png",
+          "sourceTitle": "满杯百香果热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 满杯百香果",
+          "alt": "蜜雪冰城 满杯百香果 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-10-hk.webp",
+          "sourcePage": "https://mixue.hk/",
+          "originalUrl": "https://assets.mixue.hk/products/01-fresh_fruit_tea/08-passion_fruit_tea_1400.webp",
+          "sourceTitle": "Mixue 香港地区同名商品菜单（经营主体未独立验证）",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 满杯百香果",
+          "alt": "蜜雪冰城 满杯百香果 香港菜单同名商品宣传图（地区包装可能不同；来源经营主体未独立验证）",
+          "verified": true,
+          "width": 1400,
+          "height": 1000
+        }
+      ],
+      "missingReason": "缺1张。大陆目录与香港同名菜单已核验；未找到第三张可确认的独立同款画面。"
+    },
+    {
+      "entryId": "m0huqo-11",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-11-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/zhi-shi-nai-gai-si-ji-chun",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20261010/d9f973449eee47619391c84b2e246d40.png",
+          "sourceTitle": "芝士奶盖四季春热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 芝士奶盖四季春",
+          "alt": "蜜雪冰城 芝士奶盖四季春 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-11-review1.jpg",
+          "sourcePage": "https://www.sohu.com/a/468265160_100105670",
+          "originalUrl": "https://p4.itc.cn/images01/20210524/f2689af08f1047d5b14a578e92cc0b6c.jpeg",
+          "sourceTitle": "人均8元，全网吹爆的蜜雪冰城，是「真香」还是「真坑」？ - 深窗观察",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 芝士奶盖四季春",
+          "alt": "蜜雪冰城 芝士奶盖四季春 芝士奶盖四季春测评实拍（2021年旧包装）",
+          "verified": true,
+          "width": 1080,
+          "height": 1620
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-11-review2.jpg",
+          "sourcePage": "https://www.sohu.com/a/468265160_100105670",
+          "originalUrl": "https://p1.itc.cn/images01/20210524/199aca7ec48041e1ae1262bb54326c4a.jpeg",
+          "sourceTitle": "人均8元，全网吹爆的蜜雪冰城，是「真香」还是「真坑」？ - 深窗观察",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 芝士奶盖四季春",
+          "alt": "蜜雪冰城 芝士奶盖四季春 芝士奶盖四季春测评实拍（2021年旧包装）",
+          "verified": true,
+          "width": 1080,
+          "height": 1619
+        }
+      ],
+      "missingReason": ""
+    },
+    {
+      "entryId": "m0huqo-12",
+      "images": [],
+      "missingReason": "缺3张。精确名称检索仅在2025年京东优惠转述中出现“桃葡新甜蜜双杯”，未找到可确认该商品的图片；未拿蜜桃或葡萄单款替代。"
+    },
+    {
+      "entryId": "m0huqo-13",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-13-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/lan-mei-guo-li-cha",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20260527/ecf8f5d0606843098694c232ac71386a.jpg",
+          "sourceTitle": "蓝莓果粒茶热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 蓝莓果粒茶",
+          "alt": "蜜雪冰城 蓝莓果粒茶 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-13-hk.webp",
+          "sourcePage": "https://mixue.hk/",
+          "originalUrl": "https://assets.mixue.hk/products/01-fresh_fruit_tea/13-blueberry_fruit_tea_1400.webp",
+          "sourceTitle": "Mixue 香港地区同名商品菜单（经营主体未独立验证）",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 蓝莓果粒茶",
+          "alt": "蜜雪冰城 蓝莓果粒茶 香港菜单同名商品宣传图（地区包装可能不同；来源经营主体未独立验证）",
+          "verified": true,
+          "width": 1400,
+          "height": 1000
+        }
+      ],
+      "missingReason": "缺1张。大陆目录与香港蓝莓场景图已核验；未找到第三张可确认的独立同款画面。"
+    },
+    {
+      "entryId": "m0huqo-14",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/m0huqo-14-catalog.jpg",
+          "sourcePage": "https://www.nckfhsm.com/products/ning-meng-lv-cha-2",
+          "originalUrl": "https://mxsa-oss.mxbc.net/oss/product/20250331/7f1ad09e26504e32a52c11b577a3452f.jpg",
+          "sourceTitle": "柠檬绿茶热量·价格·蜜雪冰城·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "蜜雪冰城 柠檬绿茶",
+          "alt": "蜜雪冰城 柠檬绿茶 商品目录图",
+          "verified": true,
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "missingReason": "缺2张。大陆目录已核验；媒体实拍主要是柠檬水或柠檬红茶，已排除。"
+    },
+    {
+      "entryId": "hc71dd-2",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-2-catalog.gif",
+          "sourcePage": "https://www.nckfhsm.com/products/xiao-huang-you-na-tie-yuan-chuang",
+          "originalUrl": "https://img03.luckincoffeecdn.com/commodity-admin/2026/03/11/844c67208db74e10bdc333fe9c7482ca.gif",
+          "sourceTitle": "小黄油拿铁（原创）热量·价格·瑞幸咖啡·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "瑞幸咖啡 小黄油拿铁",
+          "alt": "瑞幸咖啡 小黄油拿铁 商品目录图",
+          "verified": true,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-2-digitaling-1729045484218719.jpg",
+          "sourcePage": "https://www.digitaling.com/projects/320046.html",
+          "originalUrl": "https://file.digitaling.com/eImg/uimages/20241016/1729045484218719.jpg",
+          "sourceTitle": "瑞幸×黄油小熊：悠长假期一起瑞 - 数英",
+          "sourceKind": "media",
+          "matchedProduct": "瑞幸咖啡 小黄油拿铁",
+          "alt": "瑞幸咖啡 小黄油拿铁 黄油小熊联名新品海报",
+          "verified": true,
+          "width": 466,
+          "height": 830
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-2-digitaling-1729045491962730.jpg",
+          "sourcePage": "https://www.digitaling.com/projects/320046.html",
+          "originalUrl": "https://file.digitaling.com/eImg/uimages/20241016/1729045491962730.jpg",
+          "sourceTitle": "瑞幸×黄油小熊：悠长假期一起瑞 - 数英",
+          "sourceKind": "media",
+          "matchedProduct": "瑞幸咖啡 小黄油拿铁",
+          "alt": "瑞幸咖啡 小黄油拿铁 黄油小熊联名新品海报",
+          "verified": true,
+          "width": 466,
+          "height": 830
+        }
+      ],
+      "missingReason": ""
+    },
+    {
+      "entryId": "hc71dd-3",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-3-media1.jpg",
+          "sourcePage": "https://www.4anet.com/p/01m30v0nyham97kfe9wmt89npr",
+          "originalUrl": "https://media.4anet.com/media/83118/conversions/bcc173b1667a2b4ddc33732cd0352d0e-800.jpg",
+          "sourceTitle": "瑞幸“土豆拿铁”出圈，最好笑的辟谣出现了 - 4A广告网",
+          "sourceKind": "media",
+          "matchedProduct": "瑞幸咖啡 咸芝士豆乳拿铁",
+          "alt": "瑞幸咖啡 咸芝士豆乳拿铁 媒体注明图源为瑞幸小程序的菜单截图",
+          "verified": true,
+          "width": 800,
+          "height": 1477
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-3-media2.jpg",
+          "sourcePage": "https://www.4anet.com/p/01m30v0nyham97kfe9wmt89npr",
+          "originalUrl": "https://media.4anet.com/media/83122/conversions/2a5395a6ebd7c7730738438822cd4ade-800.jpg",
+          "sourceTitle": "瑞幸“土豆拿铁”出圈，最好笑的辟谣出现了 - 4A广告网",
+          "sourceKind": "user",
+          "matchedProduct": "瑞幸咖啡 咸芝士豆乳拿铁",
+          "alt": "瑞幸咖啡 咸芝士豆乳拿铁 媒体转载用户商品页截图，含用户标注",
+          "verified": true,
+          "width": 800,
+          "height": 1175
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-3-official.jpg",
+          "sourcePage": "https://www.sina.cn/news/detail/5241596079507965.html",
+          "originalUrl": "http://wx1.sinaimg.cn/middle/006VJ4P6ly1i83i2xthb5j30v915okjl.jpg",
+          "sourceTitle": "luckincoffee瑞幸咖啡认证账号·咸芝士豆乳拿铁老喝家指南",
+          "sourceKind": "official",
+          "matchedProduct": "瑞幸咖啡 咸芝士豆乳拿铁",
+          "alt": "瑞幸咖啡 咸芝士豆乳拿铁 品牌认证微博发布的老喝家指南海报",
+          "verified": true,
+          "width": 518,
+          "height": 690
+        }
+      ],
+      "missingReason": ""
+    },
+    {
+      "entryId": "hc71dd-4",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-4-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/mo-cha-si-rong-na-tie",
+          "originalUrl": "https://img04.luckincoffeecdn.com/commodity-admin/2026/03/18/03d43a14502b4eecbaf3e27c5cc69630.png",
+          "sourceTitle": "抹茶丝绒拿铁热量·价格·瑞幸咖啡·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "瑞幸咖啡 抹茶丝绒拿铁",
+          "alt": "瑞幸咖啡 抹茶丝绒拿铁 商品目录图",
+          "verified": true,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-4-user1.jpg",
+          "sourcePage": "https://post.smzdm.com/zz/p/a7gdrm3o/",
+          "originalUrl": "https://a.zdmimg.com/202511/01/69059c1b921fa9011.jpg_a200.jpg",
+          "sourceTitle": "瑞幸新品测评︱抹茶『丝绒』拿铁口味对比 - 什么值得买",
+          "sourceKind": "user",
+          "matchedProduct": "瑞幸咖啡 抹茶丝绒拿铁",
+          "alt": "瑞幸咖啡 抹茶丝绒拿铁 用户对比实拍拼图，含抹茶丝绒拿铁与普通抹茶拿铁；仅获取到200px预览",
+          "verified": true,
+          "width": 200,
+          "height": 200
+        }
+      ],
+      "missingReason": "缺1张。目录图与用户对比实拍已核验；用户实拍仅200px，其他结果是普通抹茶拿铁或配方文字，不计入。"
+    },
+    {
+      "entryId": "hc71dd-5",
+      "images": [
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-5-catalog.png",
+          "sourcePage": "https://www.nckfhsm.com/products/bing-xi-sheng-ye-na-tie-yuan-chuang",
+          "originalUrl": "https://img06.luckincoffeecdn.com/commodity-admin/2026/04/05/13b86519aec9431d9ee3e14158bf9c55.png",
+          "sourceTitle": "冰吸生椰拿铁（原创）热量·价格·瑞幸咖啡·优惠券可领 - 咖啡奶茶喝什么",
+          "sourceKind": "media",
+          "matchedProduct": "瑞幸咖啡 冰吸生椰拿铁",
+          "alt": "瑞幸咖啡 冰吸生椰拿铁 商品目录图",
+          "verified": true,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-5-news2.jpg",
+          "sourcePage": "https://www.digitaling.com/articles/916887.html",
+          "originalUrl": "https://file.digitaling.com/eImg/uimages/20230418/remote_168178512727504.jpg",
+          "sourceTitle": "冰吸生椰拿铁上市即卖爆！瑞幸掌握了爆款密码 - 数英",
+          "sourceKind": "media",
+          "matchedProduct": "瑞幸咖啡 冰吸生椰拿铁",
+          "alt": "瑞幸咖啡 冰吸生椰拿铁 冰吸生椰拿铁新品宣传海报",
+          "verified": true,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "localPath": "assets/drinks/mixue-luckin/hc71dd-5-news3.jpg",
+          "sourcePage": "https://www.digitaling.com/articles/916887.html",
+          "originalUrl": "https://file.digitaling.com/eImg/uimages/20230418/remote_168178512776783.jpg",
+          "sourceTitle": "冰吸生椰拿铁上市即卖爆！瑞幸掌握了爆款密码 - 数英",
+          "sourceKind": "media",
+          "matchedProduct": "瑞幸咖啡 冰吸生椰拿铁",
+          "alt": "瑞幸咖啡 冰吸生椰拿铁 冰吸生椰拿铁新品宣传海报",
+          "verified": true,
+          "width": 862,
+          "height": 1784
+        }
+      ],
+      "missingReason": ""
+    }
+  ]
+}

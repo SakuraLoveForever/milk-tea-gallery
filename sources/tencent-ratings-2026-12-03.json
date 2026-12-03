@@ -1,0 +1,922 @@
+{
+  "source": "https://docs.qq.com/sheet/DQVVTeVF6UEdPeU5T",
+  "retrievedAt": "2026-12-03T06:28:35.492Z",
+  "sheets": [
+    {
+      "id": "BB08J2",
+      "name": "益禾堂",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "益禾堂"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "胡萝卜芒芒椰"
+            },
+            {
+              "column": 1,
+              "value": 5
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "column": 0,
+              "value": "鲜榨西瓜汁"
+            },
+            {
+              "column": 1,
+              "value": 5
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "column": 0,
+              "value": "冰暴葡萄"
+            },
+            {
+              "column": 1,
+              "value": 5
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "column": 0,
+              "value": "当红莓莓米麻薯"
+            },
+            {
+              "column": 1,
+              "value": 5
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "column": 0,
+              "value": "多肉百香葡萄"
+            },
+            {
+              "column": 1,
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "column": 0,
+              "value": "橙C胡萝卜"
+            },
+            {
+              "column": 1,
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "column": 0,
+              "value": "蜜桃乌龙plus"
+            },
+            {
+              "column": 1,
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "row": 9,
+          "cells": [
+            {
+              "column": 0,
+              "value": "当红QQ美莓"
+            },
+            {
+              "column": 1,
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "row": 10,
+          "cells": [
+            {
+              "column": 0,
+              "value": "芒芒鲜米乳"
+            },
+            {
+              "column": 1,
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "row": 11,
+          "cells": [
+            {
+              "column": 0,
+              "value": "蜜桃摇摇奶砖"
+            },
+            {
+              "column": 1,
+              "value": 4.1
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "cells": [
+            {
+              "column": 0,
+              "value": "粉黛苹果"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "cells": [
+            {
+              "column": 0,
+              "value": "薄荷桃桃"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "row": 14,
+          "cells": [
+            {
+              "column": 0,
+              "value": "杨枝甘露"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "row": 15,
+          "cells": [
+            {
+              "column": 0,
+              "value": "烤奶牛乳茶"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "row": 16,
+          "cells": [
+            {
+              "column": 0,
+              "value": "板栗啵啵奶绿"
+            },
+            {
+              "column": 1,
+              "value": 3.7
+            }
+          ]
+        },
+        {
+          "row": 17,
+          "cells": [
+            {
+              "column": 0,
+              "value": "洛神红山楂"
+            },
+            {
+              "column": 1,
+              "value": 3
+            }
+          ]
+        },
+        {
+          "row": 18,
+          "cells": [
+            {
+              "column": 0,
+              "value": "柠檬小麦青汁"
+            },
+            {
+              "column": 1,
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0huqo",
+      "name": "蜜雪冰城",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "蜜雪冰城"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "雪王大圣代（草莓）"
+            },
+            {
+              "column": 1,
+              "value": 5
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "column": 0,
+              "value": "蜜桃四季春"
+            },
+            {
+              "column": 1,
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "column": 0,
+              "value": "芝士葡萄"
+            },
+            {
+              "column": 1,
+              "value": 4.4
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "column": 0,
+              "value": "冰鲜柠檬水"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "column": 0,
+              "value": "青提肉多多"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "column": 0,
+              "value": "茉莉奶绿"
+            },
+            {
+              "column": 1,
+              "value": 3.7
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "column": 0,
+              "value": "蜜桃甘露"
+            },
+            {
+              "column": 1,
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "row": 9,
+          "cells": [
+            {
+              "column": 0,
+              "value": "椰果奶茶"
+            },
+            {
+              "column": 1,
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "row": 10,
+          "cells": [
+            {
+              "column": 0,
+              "value": "满杯百香果"
+            },
+            {
+              "column": 1,
+              "value": 3
+            }
+          ]
+        },
+        {
+          "row": 11,
+          "cells": [
+            {
+              "column": 0,
+              "value": "芝士奶盖四季春"
+            },
+            {
+              "column": 1,
+              "value": 2.5
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "cells": [
+            {
+              "column": 0,
+              "value": "桃葡新甜蜜"
+            },
+            {
+              "column": 1,
+              "value": 2
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "cells": [
+            {
+              "column": 0,
+              "value": "蓝莓果粒茶"
+            },
+            {
+              "column": 1,
+              "value": 2
+            }
+          ]
+        },
+        {
+          "row": 14,
+          "cells": [
+            {
+              "column": 0,
+              "value": "柠檬绿茶"
+            },
+            {
+              "column": 1,
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hc71dd",
+      "name": "瑞幸咖啡",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "瑞幸咖啡"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "小黄油拿铁"
+            },
+            {
+              "column": 1,
+              "value": 4.8
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "column": 0,
+              "value": "咸芝士豆乳拿铁"
+            },
+            {
+              "column": 1,
+              "value": 4.2
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "column": 0,
+              "value": "抹茶丝绒拿铁"
+            },
+            {
+              "column": 1,
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "column": 0,
+              "value": "冰吸生椰拿铁"
+            },
+            {
+              "column": 1,
+              "value": 3.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jg0czq",
+      "name": "贡茶",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "贡茶"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "椰果奶茶"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "column": 0,
+              "value": "抹茶奶茶"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "column": 0,
+              "value": "芝士多肉葡萄奶盖"
+            },
+            {
+              "column": 1,
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "column": 0,
+              "value": "熊猫奶茶奶盖"
+            },
+            {
+              "column": 1,
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ytupss",
+      "name": "古茗",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "古茗"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "we2nt8",
+      "name": "森山仙草",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "森山仙草"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "1号综合仙草冻"
+            },
+            {
+              "column": 1,
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "column": 0,
+              "value": "绿豆仙草奶茶"
+            },
+            {
+              "column": 1,
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in2hm0",
+      "name": "茶百道",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "茶百道"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "西瓜啵啵"
+            },
+            {
+              "column": 1,
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k7qook",
+      "name": "沪上阿姨",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "沪上阿姨"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "西瓜椰椰"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "column": 0,
+              "value": "椰果奶茶"
+            },
+            {
+              "column": 1,
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jy1831",
+      "name": "霸王茶姬",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "霸王茶姬"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "伯牙绝弦"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mwc4yb",
+      "name": "CoCo都可",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "CoCo都可"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "CoCo奶茶"
+            },
+            {
+              "column": 1,
+              "value": 4.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pd538k",
+      "name": "快乐番薯",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "快乐番薯"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "杨枝甘露"
+            },
+            {
+              "column": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02nqk7",
+      "name": "柚小宁",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "快乐番薯"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "手锤西瓜茶"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ijhxkf",
+      "name": "萃春疯",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "沪上阿姨"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "西瓜脆啵啵"
+            },
+            {
+              "column": 1,
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "column": 0,
+              "value": "春疯奶绿"
+            },
+            {
+              "column": 1,
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oh4026",
+      "name": "喜茶",
+      "rows": [
+        {
+          "row": 1,
+          "cells": [
+            {
+              "column": 0,
+              "value": "沪上阿姨"
+            },
+            {
+              "column": 1,
+              "value": "评分"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "cells": [
+            {
+              "column": 0,
+              "value": "多肉青提"
+            },
+            {
+              "column": 1,
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

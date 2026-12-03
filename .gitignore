@@ -1,0 +1,7 @@
+.openai/
+evidence/
+__pycache__/
+*.pyc
+.env
+.env.*
+sources/catalog-*
