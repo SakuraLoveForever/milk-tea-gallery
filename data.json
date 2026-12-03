@@ -1,0 +1,478 @@
+{
+  "source": "https://docs.qq.com/sheet/DQVVTeVF6UEdPeU5T",
+  "snapshot": "2026-12-03",
+  "brands": [
+    {
+      "id": "BB08J2",
+      "name": "益禾堂",
+      "count": 17
+    },
+    {
+      "id": "m0huqo",
+      "name": "蜜雪冰城",
+      "count": 13
+    },
+    {
+      "id": "hc71dd",
+      "name": "瑞幸咖啡",
+      "count": 4
+    },
+    {
+      "id": "jg0czq",
+      "name": "贡茶",
+      "count": 4
+    },
+    {
+      "id": "ytupss",
+      "name": "古茗",
+      "count": 0
+    },
+    {
+      "id": "we2nt8",
+      "name": "森山仙草",
+      "count": 2
+    },
+    {
+      "id": "in2hm0",
+      "name": "茶百道",
+      "count": 1
+    },
+    {
+      "id": "k7qook",
+      "name": "沪上阿姨",
+      "count": 2
+    },
+    {
+      "id": "jy1831",
+      "name": "霸王茶姬",
+      "count": 1
+    },
+    {
+      "id": "mwc4yb",
+      "name": "CoCo都可",
+      "count": 1
+    },
+    {
+      "id": "pd538k",
+      "name": "快乐番薯",
+      "count": 1
+    },
+    {
+      "id": "02nqk7",
+      "name": "柚小宁",
+      "count": 1
+    },
+    {
+      "id": "ijhxkf",
+      "name": "萃春疯",
+      "count": 2
+    },
+    {
+      "id": "oh4026",
+      "name": "喜茶",
+      "count": 1
+    }
+  ],
+  "entries": [
+    {
+      "id": "BB08J2-2",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "胡萝卜芒芒椰",
+      "score": 5,
+      "sourceRow": 2
+    },
+    {
+      "id": "BB08J2-3",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "鲜榨西瓜汁",
+      "score": 5,
+      "sourceRow": 3
+    },
+    {
+      "id": "BB08J2-4",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "冰暴葡萄",
+      "score": 5,
+      "sourceRow": 4
+    },
+    {
+      "id": "BB08J2-5",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "当红莓莓米麻薯",
+      "score": 5,
+      "sourceRow": 5
+    },
+    {
+      "id": "BB08J2-6",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "多肉百香葡萄",
+      "score": 4.5,
+      "sourceRow": 6
+    },
+    {
+      "id": "BB08J2-7",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "橙C胡萝卜",
+      "score": 4.5,
+      "sourceRow": 7
+    },
+    {
+      "id": "BB08J2-8",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "蜜桃乌龙plus",
+      "score": 4.5,
+      "sourceRow": 8
+    },
+    {
+      "id": "BB08J2-9",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "当红QQ美莓",
+      "score": 4.5,
+      "sourceRow": 9
+    },
+    {
+      "id": "BB08J2-10",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "芒芒鲜米乳",
+      "score": 4.5,
+      "sourceRow": 10
+    },
+    {
+      "id": "BB08J2-11",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "蜜桃摇摇奶砖",
+      "score": 4.1,
+      "sourceRow": 11
+    },
+    {
+      "id": "BB08J2-12",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "粉黛苹果",
+      "score": 4,
+      "sourceRow": 12
+    },
+    {
+      "id": "BB08J2-13",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "薄荷桃桃",
+      "score": 4,
+      "sourceRow": 13
+    },
+    {
+      "id": "BB08J2-14",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "杨枝甘露",
+      "score": 4,
+      "sourceRow": 14
+    },
+    {
+      "id": "BB08J2-15",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "烤奶牛乳茶",
+      "score": 4,
+      "sourceRow": 15
+    },
+    {
+      "id": "BB08J2-16",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "板栗啵啵奶绿",
+      "score": 3.7,
+      "sourceRow": 16
+    },
+    {
+      "id": "BB08J2-17",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "洛神红山楂",
+      "score": 3,
+      "sourceRow": 17
+    },
+    {
+      "id": "BB08J2-18",
+      "brandId": "BB08J2",
+      "brand": "益禾堂",
+      "name": "柠檬小麦青汁",
+      "score": 3,
+      "sourceRow": 18
+    },
+    {
+      "id": "m0huqo-2",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "雪王大圣代（草莓）",
+      "score": 5,
+      "sourceRow": 2
+    },
+    {
+      "id": "m0huqo-3",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "蜜桃四季春",
+      "score": 4.5,
+      "sourceRow": 3
+    },
+    {
+      "id": "m0huqo-4",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "芝士葡萄",
+      "score": 4.4,
+      "sourceRow": 4
+    },
+    {
+      "id": "m0huqo-5",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "冰鲜柠檬水",
+      "score": 4,
+      "sourceRow": 5
+    },
+    {
+      "id": "m0huqo-6",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "青提肉多多",
+      "score": 4,
+      "sourceRow": 6
+    },
+    {
+      "id": "m0huqo-7",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "茉莉奶绿",
+      "score": 3.7,
+      "sourceRow": 7
+    },
+    {
+      "id": "m0huqo-8",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "蜜桃甘露",
+      "score": 3.5,
+      "sourceRow": 8
+    },
+    {
+      "id": "m0huqo-9",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "椰果奶茶",
+      "score": 3.5,
+      "sourceRow": 9
+    },
+    {
+      "id": "m0huqo-10",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "满杯百香果",
+      "score": 3,
+      "sourceRow": 10
+    },
+    {
+      "id": "m0huqo-11",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "芝士奶盖四季春",
+      "score": 2.5,
+      "sourceRow": 11
+    },
+    {
+      "id": "m0huqo-12",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "桃葡新甜蜜",
+      "score": 2,
+      "sourceRow": 12
+    },
+    {
+      "id": "m0huqo-13",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "蓝莓果粒茶",
+      "score": 2,
+      "sourceRow": 13
+    },
+    {
+      "id": "m0huqo-14",
+      "brandId": "m0huqo",
+      "brand": "蜜雪冰城",
+      "name": "柠檬绿茶",
+      "score": 2,
+      "sourceRow": 14
+    },
+    {
+      "id": "hc71dd-2",
+      "brandId": "hc71dd",
+      "brand": "瑞幸咖啡",
+      "name": "小黄油拿铁",
+      "score": 4.8,
+      "sourceRow": 2
+    },
+    {
+      "id": "hc71dd-3",
+      "brandId": "hc71dd",
+      "brand": "瑞幸咖啡",
+      "name": "咸芝士豆乳拿铁",
+      "score": 4.2,
+      "sourceRow": 3
+    },
+    {
+      "id": "hc71dd-4",
+      "brandId": "hc71dd",
+      "brand": "瑞幸咖啡",
+      "name": "抹茶丝绒拿铁",
+      "score": 3.5,
+      "sourceRow": 4
+    },
+    {
+      "id": "hc71dd-5",
+      "brandId": "hc71dd",
+      "brand": "瑞幸咖啡",
+      "name": "冰吸生椰拿铁",
+      "score": 3.5,
+      "sourceRow": 5
+    },
+    {
+      "id": "jg0czq-2",
+      "brandId": "jg0czq",
+      "brand": "贡茶",
+      "name": "椰果奶茶",
+      "score": 4,
+      "sourceRow": 2
+    },
+    {
+      "id": "jg0czq-3",
+      "brandId": "jg0czq",
+      "brand": "贡茶",
+      "name": "抹茶奶茶",
+      "score": 4,
+      "sourceRow": 3
+    },
+    {
+      "id": "jg0czq-4",
+      "brandId": "jg0czq",
+      "brand": "贡茶",
+      "name": "芝士多肉葡萄奶盖",
+      "score": 3.5,
+      "sourceRow": 4
+    },
+    {
+      "id": "jg0czq-5",
+      "brandId": "jg0czq",
+      "brand": "贡茶",
+      "name": "熊猫奶茶奶盖",
+      "score": 3,
+      "sourceRow": 5
+    },
+    {
+      "id": "we2nt8-2",
+      "brandId": "we2nt8",
+      "brand": "森山仙草",
+      "name": "1号综合仙草冻",
+      "score": 4.5,
+      "sourceRow": 2
+    },
+    {
+      "id": "we2nt8-3",
+      "brandId": "we2nt8",
+      "brand": "森山仙草",
+      "name": "绿豆仙草奶茶",
+      "score": 3,
+      "sourceRow": 3
+    },
+    {
+      "id": "in2hm0-2",
+      "brandId": "in2hm0",
+      "brand": "茶百道",
+      "name": "西瓜啵啵",
+      "score": 3,
+      "sourceRow": 2
+    },
+    {
+      "id": "k7qook-2",
+      "brandId": "k7qook",
+      "brand": "沪上阿姨",
+      "name": "西瓜椰椰",
+      "score": 4,
+      "sourceRow": 2
+    },
+    {
+      "id": "k7qook-3",
+      "brandId": "k7qook",
+      "brand": "沪上阿姨",
+      "name": "椰果奶茶",
+      "score": 3,
+      "sourceRow": 3
+    },
+    {
+      "id": "jy1831-2",
+      "brandId": "jy1831",
+      "brand": "霸王茶姬",
+      "name": "伯牙绝弦",
+      "score": 4,
+      "sourceRow": 2
+    },
+    {
+      "id": "mwc4yb-2",
+      "brandId": "mwc4yb",
+      "brand": "CoCo都可",
+      "name": "CoCo奶茶",
+      "score": 4.5,
+      "sourceRow": 2
+    },
+    {
+      "id": "pd538k-2",
+      "brandId": "pd538k",
+      "brand": "快乐番薯",
+      "name": "杨枝甘露",
+      "score": 1,
+      "sourceRow": 2
+    },
+    {
+      "id": "02nqk7-2",
+      "brandId": "02nqk7",
+      "brand": "柚小宁",
+      "name": "手锤西瓜茶",
+      "score": 4,
+      "sourceRow": 2
+    },
+    {
+      "id": "ijhxkf-2",
+      "brandId": "ijhxkf",
+      "brand": "萃春疯",
+      "name": "西瓜脆啵啵",
+      "score": 4.5,
+      "sourceRow": 2
+    },
+    {
+      "id": "ijhxkf-3",
+      "brandId": "ijhxkf",
+      "brand": "萃春疯",
+      "name": "春疯奶绿",
+      "score": 3,
+      "sourceRow": 3
+    },
+    {
+      "id": "oh4026-2",
+      "brandId": "oh4026",
+      "brand": "喜茶",
+      "name": "多肉青提",
+      "score": 4,
+      "sourceRow": 2
+    }
+  ]
+}

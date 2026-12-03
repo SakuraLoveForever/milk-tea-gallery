@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcf8f2">
+  <meta name="description" content="一口好心情：来自真实个人评分的奶茶品鉴馆。50 杯饮品，14 个品牌，找到今天的偏爱。">
+  <title>一口好心情 · 奶茶品鉴馆</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/motion.js" defer></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection">跳到饮品收藏</a>
+  <svg class="symbol-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.3.9-4.5 4.4 1.1 6.2-5.7-3-5.7 3 1.1-6.2-4.5-4.4 6.3-.9Z"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-cup" viewBox="0 0 24 24"><path d="m7 8 1.5 13h7L17 8M5 8h14M14 8l2-6M9 5h5"/></symbol>
+
+  </defs></svg>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#" aria-label="一口好心情 首页"><span class="brand-mark"><svg><use href="#icon-cup"/></svg></span><span>一口好心情<small>THE TEA COLLECTION</small></span></a>
+    <nav aria-label="主导航"><a class="nav-collection" href="#collection">饮品收藏</a><a href="#collection" id="nav-perfect">满分偏爱 <span class="small-star">✧</span></a><a class="source-nav" href="https://docs.qq.com/sheet/DQVVTeVF6UEdPeU5T" target="_blank" rel="noopener">原始手账</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A LITTLE SIP, A LITTLE JOY</p>
+        <h1 id="hero-title">每一口，<br><span>都有偏爱。</span></h1>
+        <p class="hero-description">把喝过的心动，认真收藏。<br>一份真实的奶茶评分，陪你找到今天那一杯。</p>
+        <div class="hero-actions"><a class="button primary" href="#collection">探索我的茶单</a><button class="button text-button" id="hero-random" disabled><svg><use href="#icon-star"/></svg> 今天喝什么</button></div>
+        <div class="hero-footnote"><span class="tiny-line"></span> 不必每一杯都满分，喜欢就值得记住。</div>
+      </div>
+      <div class="hero-art" aria-label="双杯奶茶创意插画，并非商品实拍" role="img">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-backdrop"><span>sip.<br><i>smile.</i><br>repeat.</span></div>
+        <svg class="tea-still-life" viewBox="0 0 620 590" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="milk" x1="0" x2="1"><stop stop-color="#b18a60"/><stop offset=".22" stop-color="#e0c09a"/><stop offset=".6" stop-color="#eed5b2"/><stop offset="1" stop-color="#b68d61"/></linearGradient>
+            <linearGradient id="matcha" x1="0" x2="1"><stop stop-color="#6c8059"/><stop offset=".35" stop-color="#a7b88c"/><stop offset=".7" stop-color="#bdcba5"/><stop offset="1" stop-color="#788963"/></linearGradient>
+            <linearGradient id="glass" x1="0" x2="1"><stop stop-color="white" stop-opacity=".7"/><stop offset=".2" stop-color="white" stop-opacity=".05"/><stop offset=".7" stop-color="white" stop-opacity=".02"/><stop offset="1" stop-color="white" stop-opacity=".5"/></linearGradient>
+            <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf5"/><stop offset=".5" stop-color="#e6dac8"/><stop offset="1" stop-color="#c1ac91"/></linearGradient>
+            <linearGradient id="straw" x1="0" x2="1"><stop stop-color="#79472d"/><stop offset=".5" stop-color="#bb8b65"/><stop offset="1" stop-color="#643c28"/></linearGradient>
+            <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#dac8a7"/></linearGradient>
+            <radialGradient id="pearl"><stop offset="0" stop-color="#78543a"/><stop offset=".65" stop-color="#422e21"/><stop offset="1" stop-color="#271e19"/></radialGradient>
+            <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+            <filter id="cup-shadow" x="-60%" y="-30%" width="240%" height="190%"><feDropShadow dx="5" dy="25" stdDeviation="15" flood-color="#604b36" flood-opacity=".2"/></filter>
+            <clipPath id="main-clip"><path d="m156 214 24 249q3 27 80 27t80-27l24-249Z"/></clipPath>
+            <clipPath id="back-clip"><path d="m354 219 18 211q2 23 65 23t65-23l18-211Z"/></clipPath>
+          </defs>
+          <ellipse cx="321" cy="515" rx="218" ry="24" fill="#866344" opacity=".18" filter="url(#blur)"/>
+          <g transform="rotate(12 436 340)" filter="url(#cup-shadow)">
+            <path d="m354 219 18 211q2 23 65 23t65-23l18-211Z" fill="url(#matcha)"/>
+            <g clip-path="url(#back-clip)"><path d="M345 220h185v65q-48 16-89-5t-96 2Z" fill="url(#cream)"/><path d="M345 287q40-24 82 7t104-4v25q-58 25-104-2t-82 2Z" fill="#d6d5b3" opacity=".5"/><path d="M377 244 394 429" stroke="white" stroke-opacity=".4" stroke-width="7" stroke-linecap="round"/></g>
+            <path d="m354 219 18 211q2 23 65 23t65-23l18-211Z" fill="url(#glass)" stroke="#fff7df" stroke-opacity=".65"/>
+            <path d="m452 233 19-146" stroke="#49604a" stroke-width="14" stroke-linecap="round"/><path d="m449 229 19-141" stroke="#aab99d" stroke-width="3" stroke-opacity=".6"/>
+            <ellipse cx="437" cy="218" rx="84" ry="19" fill="url(#cream)"/><path d="M350 217v12q87 32 174 0v-12" fill="url(#lid)"/><ellipse cx="437" cy="216" rx="87" ry="19" fill="#f8f3e2"/><ellipse cx="437" cy="215" rx="77" ry="13" fill="none" stroke="#d6cab6" stroke-width="2"/>
+            <text x="437" y="348" fill="#f6f1dc" text-anchor="middle" font-size="26" font-family="Georgia" font-style="italic">a little joy</text><path d="M409 365h56" stroke="#f6f1dc" opacity=".6"/>
+          </g>
+          <g class="front-tea" transform="rotate(-10 260 350)" filter="url(#cup-shadow)">
+            <path d="m156 214 24 249q3 27 80 27t80-27l24-249Z" fill="url(#milk)"/>
+            <g clip-path="url(#main-clip)"><path d="M145 209h230v55q-64 16-110-1t-120 5Z" fill="url(#cream)"/>
+              <path d="M156 417q65 34 200-2v90H156Z" fill="#986544" opacity=".25"/>
+              <g fill="url(#pearl)"><circle cx="201" cy="451" r="12"/><circle cx="228" cy="468" r="12"/><circle cx="254" cy="449" r="13"/><circle cx="282" cy="471" r="12"/><circle cx="310" cy="451" r="13"/><circle cx="207" cy="476" r="10"/><circle cx="254" cy="479" r="11"/><circle cx="329" cy="474" r="11"/><circle cx="284" cy="432" r="10"/><circle cx="227" cy="429" r="10"/></g>
+              <path d="m180 255 17 170" stroke="#fff8e6" stroke-width="9" stroke-linecap="round" opacity=".6"/>
+              <g fill="#fff9e9" opacity=".45"><rect x="205" y="266" width="27" height="24" rx="6" transform="rotate(15 218 278)"/><rect x="287" y="270" width="27" height="25" rx="6" transform="rotate(-20 300 280)"/></g>
+            </g>
+            <path d="m156 214 24 249q3 27 80 27t80-27l24-249Z" fill="url(#glass)" stroke="#fff6e0" stroke-opacity=".7" stroke-width="2"/>
+            <path d="m283 231 8-161" stroke="url(#straw)" stroke-width="17" stroke-linecap="round"/><path d="m279 223 8-149" stroke="#eed1a9" stroke-opacity=".4" stroke-width="3"/>
+            <ellipse cx="260" cy="216" rx="106" ry="23" fill="#9a7652"/><path d="M149 211v15q111 39 222 0v-15" fill="url(#lid)"/><ellipse cx="260" cy="211" rx="111" ry="24" fill="#f8f1df"/><ellipse cx="260" cy="209" rx="99" ry="17" fill="none" stroke="#d7c8af" stroke-width="2"/><path d="M175 204q82-22 166 0" stroke="white" stroke-width="4" fill="none" opacity=".8"/>
+            <rect x="218" y="321" width="83" height="84" rx="41.5" fill="#fdf8ea" opacity=".92"/><text x="260" y="353" text-anchor="middle" fill="#8c5838" font-size="12" letter-spacing="3" font-family="Georgia">TEA</text><text x="260" y="381" text-anchor="middle" fill="#8c5838" font-size="25" font-family="Georgia" font-style="italic">joy.</text>
+          </g>
+          <g transform="translate(455 484) rotate(-19)"><path d="M0 0q33-59 76-25Q58 19 0 0" fill="#5a7450"/><path d="M0 0q29-22 69-24" stroke="#9aae84" fill="none"/><path d="m28-12 6-15m5 12 16 4" stroke="#9aae84" fill="none"/></g>
+          <g transform="translate(119 435) rotate(28)"><path d="M0 0q-33-43-52-15Q-47 10 0 0" fill="#7c8b5d"/><path d="m-47-14 46 14" stroke="#a9b18a"/></g>
+        </svg>
+        <div class="floating-note note-score"><span class="note-star"><svg><use href="#icon-star"/></svg></span><span>偏爱有迹可循<strong><span id="art-perfect">—</span> 杯满分心动</strong></span></div>
+        <span class="art-caption">TEA, WITH A PERSONAL TOUCH <i>创意插画</i></span>
+        <div class="art-spark spark-one">✧</div><div class="art-spark spark-two">✦</div>
+      </div>
+    </section>
+    <section class="collection-intro wrap" aria-label="收藏统计"><p>一杯一记，<br><em>都是生活的小确幸。</em></p><div class="stat"><strong id="stat-drinks">—</strong><span>杯真实评分</span></div><div class="stat"><strong id="stat-brands">—</strong><span>个茶饮品牌</span></div><div class="stat"><strong id="stat-average">—</strong><span>平均偏爱 / 5</span></div><div class="snapshot"><span class="status-dot"></span> 私人品鉴手账<small>腾讯文档快照 · 2026.12.03</small></div></section>
+    <section class="gallery-section" id="collection" aria-labelledby="gallery-title"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">THE TASTE ARCHIVE <span class="section-number">/ 01</span></p><h2 id="gallery-title">我的饮品收藏<span>每一杯，都有自己的位置。</span></h2></div><button id="random" class="button random-button" disabled><svg><use href="#icon-star"/></svg>今天喝什么</button></div>
+      <div class="toolbar"><div class="modes" role="group" aria-label="评分筛选"><button id="all-mode" aria-pressed="true" disabled>全部收藏</button><button id="perfect" aria-pressed="false" disabled><svg><use href="#icon-star"/></svg>满分偏爱 <span id="perfect-count">—</span></button></div><div class="search-sort"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="找一杯心动，或一个品牌" aria-label="搜索饮品或品牌" disabled></label><label class="sort-box"><span class="sr-only">排序方式</span><select id="sort" disabled><option value="desc">评分从高到低</option><option value="asc">评分从低到高</option><option value="source">原始手账顺序</option></select></label></div></div>
+      <div id="brands" class="brand-filters" role="group" aria-label="品牌筛选"></div>
+      <div class="results-bar"><p id="result-count" aria-live="polite" aria-atomic="true">正在翻开茶饮手账…</p><button id="reset" class="reset-button" hidden>清除筛选 <span aria-hidden="true">×</span></button></div>
+      <div id="loading" class="loading-state"><span class="loading-cup"><svg><use href="#icon-cup"/></svg></span><p>好心情，正在倒入杯中…</p></div>
+      <div id="load-error" class="empty-state" hidden><span class="empty-art">!</span><h3>手账暂时没能翻开</h3><p>评分数据加载失败。请检查连接，再试一次。</p><button id="retry" class="button primary">重新加载</button></div>
+      <div id="empty" class="empty-state" hidden><svg class="empty-cup"><use href="#icon-cup"/></svg><span class="eyebrow">A LITTLE ROOM FOR MORE</span><h3 id="empty-title">这一页，等待新的心动。</h3><p id="empty-description"></p><button id="empty-reset" class="button primary">看看全部收藏</button></div>
+      <div id="images-error" class="images-error" hidden><p>图片资料加载失败，评分仍可浏览。</p><button id="images-retry">重新加载图片资料</button></div>
+      <div id="grid" class="drink-grid"></div>
+      <div class="gallery-end"><span></span><p>口味很私人，快乐很具体。</p><span></span></div>
+    </div></section>
+  </main>
+  <footer class="wrap"><a class="footer-brand" href="#">一口好心情<span>Made for the little joys.</span></a><p>评分来自个人手账，仅代表个人口味。<br>静态快照 · 非实时同步 · 首屏静物为创意插画，商品图片注明来源</p><a href="https://docs.qq.com/sheet/DQVVTeVF6UEdPeU5T" target="_blank" rel="noopener">查看腾讯文档</a></footer>
+  <dialog id="detail" aria-labelledby="detail-name"><div class="dialog-content"><button id="close-detail" class="close-button" aria-label="关闭饮品详情">×</button><section id="photo-gallery" class="photo-gallery" tabindex="0" aria-label="商品图片画廊，左右方向键切换图片"><div id="photo-stage" class="photo-stage"><p id="photo-status" class="photo-status" role="status"></p></div><div class="photo-toolbar"><span id="photo-counter" aria-live="polite"></span><div id="photo-controls" class="photo-controls"><button id="photo-prev" aria-label="上一张商品图片">上一张</button><button id="photo-next" aria-label="下一张商品图片">下一张</button></div></div><div id="photo-thumbnails" class="photo-thumbnails" role="group" aria-label="选择商品图片"></div><button id="photo-retry" class="photo-retry" hidden>重新加载图片</button><p id="photo-missing-reason" class="photo-missing-reason"></p><div id="photo-attribution" class="photo-attribution"><span id="photo-source-kind"></span><a id="photo-source" target="_blank" rel="noopener"></a></div></section><div class="detail-copy"><p class="eyebrow" id="detail-brand"></p><h2 id="detail-name"></h2><p class="detail-kicker">一杯被认真记录的偏爱</p><div class="detail-score"><strong id="detail-score"></strong><span>/ 5</span></div><div class="score-track" role="img" id="score-visual"><span id="score-fill"></span></div><p class="detail-note">保留原始评分，不替口味下定义。<br>这份手账里，分数就是最直接的记录。</p><a id="detail-source" target="_blank" rel="noopener">查看原始评分</a><p class="detail-meta" id="detail-meta"></p></div></div></dialog>
+  <noscript><p class="noscript">请启用 JavaScript 以查看、搜索这份饮品评分手账。<a href="https://docs.qq.com/sheet/DQVVTeVF6UEdPeU5T">也可直接查看腾讯文档。</a></p></noscript>
+</body>
+</html>
