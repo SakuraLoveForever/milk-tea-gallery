@@ -84,7 +84,7 @@
           "verificationNote": "核对来源正文及完整下载图中的品牌、商品名称/视觉内容；非小程序截图。"
         }
       ],
-      "missingReason": "已核验2张。额外用户晒单显示“鲜榨西瓜汁霸王桶”，与条目规格有差异，未混用；未找到第3张可下载、明确同款的独立图片。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "BB08J2-4",
@@ -106,7 +106,7 @@
           "verificationNote": "商品详情页主标题与益禾堂品牌匹配；已人工查看下载图片。第三方收录图，不标称官方小程序截图。"
         }
       ],
-      "missingReason": "已核验1张。官网旧版品牌展示页索引含“冰暴葡萄”，但源站TLS连接失败；搜索中“冰暴酸奶葡萄”“冰暴芝芝葡萄”“葡萄啵啵”均为不同款，已排除。"
+      "missingReason": "当前已核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "BB08J2-5",
@@ -178,7 +178,7 @@
           "verificationNote": "商品详情页主标题与益禾堂品牌匹配；已人工查看下载图片。第三方收录图，不标称官方小程序截图。"
         }
       ],
-      "missingReason": "已核验1张。精确名称搜索主要返回同一第三方菜单和无配图携程点评；未找到可验证的额外同款图片。"
+      "missingReason": "当前已核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "BB08J2-7",
@@ -414,7 +414,7 @@
           "verificationNote": "核对来源正文及完整下载图中的品牌、商品名称/视觉内容；非小程序截图。"
         }
       ],
-      "missingReason": "已核验2张。另有多款联名合照但杯型无法唯一绑定该产品，未凑图；尚缺1张明确同款的独立图片。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "BB08J2-12",
@@ -699,7 +699,7 @@
           "verificationNote": "来源正文明确品牌和商品名，下载后查看完整图片核对；保留原图未裁切。"
         }
       ],
-      "missingReason": "已核验2张。公开搜索额外结果只有漫展报道/行业新品列表，没有可唯一确认该饮品的独立产品图。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "BB08J2-18",
@@ -782,7 +782,7 @@
           "attribution": "メイド理世 / Wikimedia Commons / CC BY-SA 4.0；原文件未修改"
         }
       ],
-      "missingReason": "缺1张。已核验大陆商品目录图和Commons草莓口味实拍；测评文章中的黑糖珍珠圣代已排除。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "m0huqo-3",
@@ -810,9 +810,21 @@
           "verified": true,
           "width": 1400,
           "height": 1000
+        },
+        {
+          "localPath": "assets/drinks/online-round2/m0huqo-3-peachmini.png",
+          "sourcePage": "https://finance.sina.com.cn/roll/2026-05-17/doc-inhyekzp1931331.shtml",
+          "originalUrl": "https://n.sinaimg.cn/sinakd20260517s/466/w1075h991/20260517/0439-319e0f63bd6c374e3b4b965889e3d25d.png",
+          "sourceTitle": "新浪财经转引 蜜桃四季春媒体小程序截图（非本次亲自截图）",
+          "sourceKind": "media",
+          "matchedProduct": "蜜桃四季春",
+          "alt": "媒体转引的蜜雪冰城小程序蜜桃四季春点单截图",
+          "verified": true,
+          "width": 1075,
+          "height": 991
         }
       ],
-      "missingReason": "缺1张。已核验大陆目录与香港地区不同宣传构图；媒体测评候选实际为棒打鲜橙，已排除。"
+      "missingReason": ""
     },
     {
       "entryId": "m0huqo-4",
@@ -828,9 +840,21 @@
           "verified": true,
           "width": 480,
           "height": 480
+        },
+        {
+          "localPath": "assets/drinks/online-round2/m0huqo-4-cheesegrape.jpg",
+          "sourcePage": "https://www.foodline.sg/catering/Mixue/",
+          "originalUrl": "https://www.foodline.sg/PageImage/Caterer/Mixue/91586_original.jpg",
+          "sourceTitle": "FoodLine新加坡 蜜雪冰城芝士葡萄商品展示（地区版本）",
+          "sourceKind": "media",
+          "matchedProduct": "芝士葡萄",
+          "alt": "蜜雪冰城芝士葡萄新加坡地区商品图，带奶盖和葡萄",
+          "verified": true,
+          "width": 2000,
+          "height": 1462
         }
       ],
-      "missingReason": "缺2张。仅核验大陆目录主图；海外结果为新加坡芝士葡萄，未在本轮完成源页面和下载核验。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "m0huqo-5",
@@ -890,7 +914,7 @@
           "height": 480
         }
       ],
-      "missingReason": "缺2张。仅核验大陆目录青提图；搜索返回大量葡萄肉多多、AI青提海报，已排除。团购页有候选，本轮未下载核验。"
+      "missingReason": "当前已核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "m0huqo-7",
@@ -962,7 +986,7 @@
           "height": 1000
         }
       ],
-      "missingReason": "缺1张。大陆目录与香港同名菜单已核验；图片搜索主要返回杨枝甘露和蜜桃冰淇淋，已排除。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "m0huqo-9",
@@ -990,9 +1014,21 @@
           "verified": true,
           "width": 1400,
           "height": 1000
+        },
+        {
+          "localPath": "assets/drinks/online-round2/m0huqo-9-jelly.png",
+          "sourcePage": "https://www.bacaoo.com/article/15634",
+          "originalUrl": "https://img1.bacaoo.com/0ce3ea9a-2c23-4a0c-a77c-0553d57cd59a.jpg",
+          "sourceTitle": "拔草哦 蜜雪冰城椰果奶茶爽脆椰果宣传图",
+          "sourceKind": "media",
+          "matchedProduct": "椰果奶茶",
+          "alt": "蜜雪冰城椰果奶茶爽脆椰果宣传海报",
+          "verified": true,
+          "width": 955,
+          "height": 869
         }
       ],
-      "missingReason": "缺1张。大陆目录与香港同名菜单已核验；未找到第三张可确认的独立同款画面。"
+      "missingReason": ""
     },
     {
       "entryId": "m0huqo-10",
@@ -1020,9 +1056,21 @@
           "verified": true,
           "width": 1400,
           "height": 1000
+        },
+        {
+          "localPath": "assets/drinks/online-round2/m0huqo-10-passion.jpg",
+          "sourcePage": "https://www.foodtalks.cn/news/38355",
+          "originalUrl": "https://static.foodtalks.cn/image/post/d7267fd227d73ef39a4e546b1b4321f3.jpg",
+          "sourceTitle": "FoodTalks 蜜雪冰城满杯百香果与棒打鲜橙组合海报",
+          "sourceKind": "media",
+          "matchedProduct": "满杯百香果",
+          "alt": "蜜雪冰城夏日组合海报，右侧为标名满杯百香果",
+          "verified": true,
+          "width": 1080,
+          "height": 445
         }
       ],
-      "missingReason": "缺1张。大陆目录与香港同名菜单已核验；未找到第三张可确认的独立同款画面。"
+      "missingReason": ""
     },
     {
       "entryId": "m0huqo-11",
@@ -1069,7 +1117,7 @@
     {
       "entryId": "m0huqo-12",
       "images": [],
-      "missingReason": "缺3张。精确名称检索仅在2025年京东优惠转述中出现“桃葡新甜蜜双杯”，未找到可确认该商品的图片；未拿蜜桃或葡萄单款替代。"
+      "missingReason": "当前已核实0张独立商品图片，距每款至少3张还差3张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "m0huqo-13",
@@ -1099,7 +1147,7 @@
           "height": 1000
         }
       ],
-      "missingReason": "缺1张。大陆目录与香港蓝莓场景图已核验；未找到第三张可确认的独立同款画面。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "m0huqo-14",
@@ -1115,9 +1163,21 @@
           "verified": true,
           "width": 480,
           "height": 480
+        },
+        {
+          "localPath": "assets/drinks/online-round2/m0huqo-14-lemon.jpg",
+          "sourcePage": "https://youhui.bacaoo.com/p/240812",
+          "originalUrl": "https://img1.bacaoo.com/440cafbfa59657538681a739319beca6.png",
+          "sourceTitle": "拔草哦 蜜雪冰城甜蜜暖冬柠檬绿茶商品图",
+          "sourceKind": "media",
+          "matchedProduct": "柠檬绿茶",
+          "alt": "蜜雪冰城甜蜜暖冬柠檬绿茶促销商品图",
+          "verified": true,
+          "width": 750,
+          "height": 560
         }
       ],
-      "missingReason": "缺2张。大陆目录已核验；媒体实拍主要是柠檬水或柠檬红茶，已排除。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "hc71dd-2",
@@ -1231,7 +1291,7 @@
           "height": 200
         }
       ],
-      "missingReason": "缺1张。目录图与用户对比实拍已核验；用户实拍仅200px，其他结果是普通抹茶拿铁或配方文字，不计入。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "hc71dd-5",
@@ -1278,32 +1338,32 @@
     {
       "entryId": "jg0czq-2",
       "images": [],
-      "missingReason": "未找到评分表所指贡茶分支的精确椰果奶茶图片。公开结果包含多个贡茶品牌分支及其他品牌椰果奶茶，未采用。"
+      "missingReason": "当前已核实0张独立商品图片，距每款至少3张还差3张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "jg0czq-3",
       "images": [],
-      "missingReason": "公开找到Gong Cha海外抹茶奶茶用户分享，但源表仅写贡茶，分支与配方对应关系尚未核实，未将海外同名图冒充本款。"
+      "missingReason": "当前已核实0张独立商品图片，距每款至少3张还差3张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "jg0czq-4",
       "images": [],
-      "missingReason": "未找到贡茶芝士多肉葡萄奶盖的精确匹配证据。搜索结果出现见茶山/Jian Cha、Tinctea和Gong Cha其他葡萄系列，均未采用。"
+      "missingReason": "当前已核实0张独立商品图片，距每款至少3张还差3张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "jg0czq-5",
       "images": [],
-      "missingReason": "公开结果多为熊猫奶盖、熊猫奶茶或不同贡茶分支；未核实原表熊猫奶茶奶盖的精确商品对应，不采用相近品名图。"
+      "missingReason": "当前已核实0张独立商品图片，距每款至少3张还差3张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "we2nt8-2",
       "images": [],
-      "missingReason": "公开点评页有1号综合仙草相关标签，携程正文明确的是1号招牌仙草冻，尚无可下载并精确对应1号综合仙草冻的图片证据。未用其他烧仙草代替。"
+      "missingReason": "当前已核实0张独立商品图片，距每款至少3张还差3张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "we2nt8-3",
       "images": [],
-      "missingReason": "携程森山仙草门店菜单列有绿豆仙草奶茶，但未取得与该菜名绑定的可核实商品图片，未采用菜单中其他仙草冻图。"
+      "missingReason": "当前已核实0张独立商品图片，距每款至少3张还差3张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "in2hm0-2",
@@ -1320,9 +1380,21 @@
           "width": 1125,
           "height": 897,
           "verificationNote": "源页JSON-LD的产品名及品牌与评分记录精确匹配；已人工查看下载图，无个人订单信息，2026-12-03。"
+        },
+        {
+          "localPath": "assets/drinks/online-round2/in2hm0-2-watermelon.png",
+          "sourcePage": "https://www.chabaidao.com/enm",
+          "originalUrl": "https://www.chabaidao.com/Uploads/image/20250826/s1_20250826173009_64334.png",
+          "sourceTitle": "茶百道官网 2025版西瓜啵啵产品展示（旧版包装）",
+          "sourceKind": "official",
+          "matchedProduct": "西瓜啵啵",
+          "alt": "茶百道官网西瓜啵啵透明杯商品图",
+          "verified": true,
+          "width": 463,
+          "height": 875
         }
       ],
-      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "k7qook-2",
@@ -1338,14 +1410,26 @@
           "verified": true,
           "width": 1600,
           "height": 900
+        },
+        {
+          "localPath": "assets/drinks/online-round2/k7qook-2-aunt.png",
+          "sourcePage": "https://www.ganhuoku.cn/archives/202571",
+          "originalUrl": "https://cdn.ganhuoku.cn/ganhuoku-cn/2023/05/1683896201-2f824549c6b2f0c6db9f053cf0c64a708a53.png",
+          "sourceTitle": "广告人干货库 沪上阿姨西瓜系列新品，右侧西瓜椰椰",
+          "sourceKind": "media",
+          "matchedProduct": "西瓜椰椰",
+          "alt": "沪上阿姨夏季新品组合图，右侧为西瓜椰椰",
+          "verified": true,
+          "width": 661,
+          "height": 386
         }
       ],
-      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "k7qook-3",
       "images": [],
-      "missingReason": "公开结果为西米椰果奶茶、血糯米波波椰果奶茶等更具体的其他款式，未确认与源表椰果奶茶完全相同，未采用。"
+      "missingReason": "当前已核实0张独立商品图片，距每款至少3张还差3张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "jy1831-2",
@@ -1361,9 +1445,33 @@
           "verified": true,
           "width": 3200,
           "height": 1800
+        },
+        {
+          "localPath": "assets/drinks/online-round2/jy1831-2-boya1.png",
+          "sourcePage": "https://www.sohu.com/a/791988344_121117476",
+          "originalUrl": "https://q4.itc.cn/q_70/images03/20240709/438cf0afff7d4c1da1fcc1f9e55a6456.png",
+          "sourceTitle": "搜狐优惠报道 伯牙绝弦商品海报",
+          "sourceKind": "media",
+          "matchedProduct": "伯牙绝弦",
+          "alt": "霸王茶姬伯牙绝弦红底商品海报",
+          "verified": true,
+          "width": 522,
+          "height": 536
+        },
+        {
+          "localPath": "assets/drinks/online-round2/jy1831-2-boya2.jpg",
+          "sourcePage": "https://www.sohu.com/a/738071641_120956216",
+          "originalUrl": "https://p5.itc.cn/images01/20231121/4bff311d65884804a8026578af0e23b1.jpeg",
+          "sourceTitle": "搜狐设计分享 伯牙绝弦旧版产品图",
+          "sourceKind": "media",
+          "matchedProduct": "伯牙绝弦",
+          "alt": "霸王茶姬伯牙绝弦旧版纸杯产品摄影",
+          "verified": true,
+          "width": 800,
+          "height": 800
         }
       ],
-      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+      "missingReason": ""
     },
     {
       "entryId": "mwc4yb-2",
@@ -1381,7 +1489,7 @@
           "height": 208
         }
       ],
-      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+      "missingReason": "当前已核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "pd538k-2",
@@ -1398,14 +1506,26 @@
           "width": 800,
           "height": 450,
           "verificationNote": "源页JSON-LD的产品名及品牌与评分记录精确匹配；已人工查看下载图，无个人订单信息，2026-12-03。"
+        },
+        {
+          "localPath": "assets/drinks/online-round2/pd538k-2-happy.jpg",
+          "sourcePage": "https://www.klfspp.com/brandEn.html",
+          "originalUrl": "https://www.klfspp.com/images/en/product-3.jpg",
+          "sourceTitle": "快乐番薯官网英文产品页 杨枝甘露",
+          "sourceKind": "official",
+          "matchedProduct": "杨枝甘露",
+          "alt": "快乐番薯官网杨枝甘露产品展示，附英文品名",
+          "verified": true,
+          "width": 1920,
+          "height": 820
         }
       ],
-      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+      "missingReason": "当前已核实2张独立商品图片，距每款至少3张还差1张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "02nqk7-2",
       "images": [],
-      "missingReason": "对柚小宁手锤西瓜茶及品牌西瓜关键词的有界公开检索未取得可核实精确商品图；未用其他品牌西瓜茶代替。"
+      "missingReason": "当前已核实0张独立商品图片，距每款至少3张还差3张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "ijhxkf-2",
@@ -1424,7 +1544,7 @@
           "verificationNote": "源页JSON-LD的产品名及品牌与评分记录精确匹配；已人工查看下载图，无个人订单信息，2026-12-03。"
         }
       ],
-      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+      "missingReason": "当前已核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "ijhxkf-3",
@@ -1443,7 +1563,7 @@
           "verificationNote": "源页JSON-LD的产品名及品牌与评分记录精确匹配；已人工查看下载图，无个人订单信息，2026-12-03。"
         }
       ],
-      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+      "missingReason": "当前已核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
     },
     {
       "entryId": "oh4026-2",
@@ -1461,7 +1581,7 @@
           "height": 720
         }
       ],
-      "missingReason": "当前仅核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
+      "missingReason": "当前已核实1张独立商品图片，距每款至少3张还差2张；未使用重复尺寸、裁切副本或其他商品凑数。"
     }
   ]
 }
