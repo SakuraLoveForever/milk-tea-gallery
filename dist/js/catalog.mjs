@@ -173,7 +173,7 @@ export function createCatalog({ motion, getPhotos, onOpen }) {
   for (const id of ['reset', 'empty-reset']) {
     $(id).addEventListener('click', () => {
       change(defaultFilters());
-      if (id === 'empty-reset') $('all-mode').focus({ preventScroll: true });
+      $('all-mode').focus();
     });
   }
   for (const id of ['random', 'hero-random']) {
