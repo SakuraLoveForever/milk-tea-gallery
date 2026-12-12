@@ -1,0 +1,1286 @@
+/* Collection controls, drink cards, loading and empty states. */
+
+.gallery-section {
+  scroll-margin-top: 24px;
+  padding-bottom: 50px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.section-heading .eyebrow {
+  font-size: 10px;
+  margin-bottom: 13px;
+}
+
+.section-number {
+  color: #9a8877;
+  margin-left: 13px;
+}
+
+.section-heading h2>span {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 400;
+  margin-left: 22px;
+  letter-spacing: .7px;
+}
+
+.random-button {
+  background: transparent;
+  border: 1px solid #b99e84;
+  border-radius: 7px;
+  gap: 10px;
+  font-size: 13px;
+  min-height: 46px;
+}
+
+.random-button svg {
+  color: var(--caramel);
+  width: 16px;
+  height: 16px;
+}
+
+.random-button>span {
+  margin-left: 15px;
+  font-size: 17px;
+}
+
+.random-button:hover {
+  background: #f2e9dd;
+  transform: translateY(-2px);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.modes {
+  display: flex;
+  align-self: stretch;
+  gap: 24px;
+  min-height: 48px;
+}
+
+.modes button {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 12px 0;
+  background: transparent;
+  font-size: 14px;
+  color: var(--muted);
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+.modes button[aria-pressed=true] {
+  color: var(--caramel);
+  border-bottom-color: var(--caramel);
+}
+
+.modes button svg {
+  width: 15px;
+  height: 15px;
+}
+
+.modes button>span {
+  font-size: 10px;
+  line-height: 20px;
+  padding: 0 6px;
+  background: #ece1d2;
+  border-radius: 4px;
+  color: #755740;
+  margin-left: 3px;
+}
+
+.search-sort {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  background: #fffdf9;
+  border-radius: 7px;
+  padding: 0 13px;
+  gap: 9px;
+  height: 44px;
+}
+
+.search-box svg {
+  width: 17px;
+  height: 17px;
+  color: #8b7b6b;
+}
+
+.search-box input {
+  background: none;
+  outline: none;
+  border: 0;
+  min-width: 0;
+  width: 210px;
+  font-size: 12px;
+  color: var(--ink);
+}
+
+.search-box input::placeholder {
+  color: var(--muted);
+}
+
+.search-box:focus-within {
+  outline: 2px solid var(--caramel);
+  outline-offset: 3px;
+}
+
+.sort-box select {
+  height: 44px;
+  width: 152px;
+  padding: 0 27px 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #fffdf9;
+  color: var(--muted);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.brand-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  border-top: 1px solid var(--line);
+  padding-top: 23px;
+}
+
+.brand-filters button {
+  font-size: 12px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 8px 13px;
+  min-height: 35px;
+  transition: background .2s,border-color .2s,color .2s;
+}
+
+.brand-filters button>span {
+  color: #8c7c6b;
+  font-size: 10px;
+  margin-left: 8px;
+  font-family: var(--serif);
+}
+
+.brand-filters button[aria-pressed=true] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.brand-filters button[aria-pressed=true]>span {
+  color: #e7d8c4;
+}
+
+.brand-filters button:hover:not([aria-pressed=true]) {
+  background: #eee4d7;
+  border-color: #cbb59c;
+}
+
+.results-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 60px;
+  padding-top: 6px;
+}
+
+.results-bar>p {
+  font-size: 11px;
+  letter-spacing: .5px;
+  color: var(--muted);
+}
+
+.results-bar strong {
+  font-family: var(--serif);
+  font-size: 14px;
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.reset-button {
+  background: transparent;
+  font-size: 11px;
+  color: var(--caramel);
+  padding: 8px;
+}
+
+.reset-button>span {
+  font-size: 17px;
+  margin-left: 6px;
+}
+
+.drink-grid {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 20px;
+}
+
+.drink-card {
+  border: 1px solid var(--line);
+  background: #fffdf9;
+  border-radius: 13px;
+  padding: 0;
+  text-align: left;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  box-shadow: 0 2px 4px #49341c02;
+  transition: box-shadow .25s,border-color .25s;
+  will-change: auto;
+}
+
+.drink-card:hover {
+  box-shadow: 0 15px 35px #674a2b14;
+  border-color: #ceb89d;
+}
+
+.card-visual {
+  height: 172px;
+  background: var(--card-bg);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-visual:before {
+  content: '';
+  position: absolute;
+  width: 137px;
+  height: 137px;
+  top: 20px;
+  border: 1px solid var(--circle);
+  border-radius: 50%;
+}
+
+.card-visual:after {
+  content: '';
+  position: absolute;
+  width: 170px;
+  height: 170px;
+  top: 4px;
+  border: 1px solid var(--circle);
+  opacity: .4;
+  border-radius: 50%;
+}
+
+.card-cup {
+  width: 123px;
+  height: 145px;
+  stroke: none;
+  z-index: 1;
+  transform: rotate(-8deg);
+  transition: transform .45s var(--ease);
+}
+
+.drink-card:nth-child(2n) .card-cup {
+  transform: rotate(8deg);
+}
+
+.drink-card:hover .card-cup {
+  transform: translateY(-5px) rotate(0);
+}
+
+.card-index {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  font-size: 10px;
+  font-family: var(--serif);
+  color: var(--visual-ink);
+  letter-spacing: 1px;
+}
+
+.perfect-badge {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  border: 1px solid #fff8ee99;
+  background: #fffaf0b5;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 7px;
+  border-radius: 4px;
+  font-size: 9px;
+  color: #865025;
+}
+
+.perfect-badge svg {
+  width: 10px;
+  height: 10px;
+  fill: currentColor;
+  stroke-width: 1;
+}
+
+.visual-caption {
+  position: absolute;
+  right: 10px;
+  bottom: 8px;
+  color: var(--visual-ink);
+  font-size: 8px;
+  letter-spacing: 1.2px;
+  opacity: 1;
+}
+
+.card-copy {
+  padding: 18px 18px 17px;
+}
+
+.card-brand {
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: 1.2px;
+  margin: 0 0 8px;
+}
+
+.card-name {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: .3px;
+  margin: 0;
+  min-height: 51px;
+  overflow-wrap: anywhere;
+}
+
+.card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 11px;
+  border-top: 1px solid #eee6db;
+  margin-top: 13px;
+}
+
+.card-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--caramel);
+}
+
+.card-rating svg {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+  stroke-width: 1;
+}
+
+.card-rating strong {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.card-rating small {
+  font-size: 9px;
+  color: var(--muted);
+  margin: 5px 0 0 1px;
+}
+
+.card-arrow {
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  transition: background .2s,color .2s;
+}
+
+.card-arrow svg {
+  width: 13px;
+  height: 13px;
+  transform: rotate(-35deg);
+}
+
+.drink-card:hover .card-arrow {
+  background: var(--caramel);
+  color: white;
+  border-color: var(--caramel);
+}
+
+.gallery-end {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 23px;
+  margin-top: 44px;
+}
+
+.gallery-end>span {
+  height: 1px;
+  width: 50px;
+  background: var(--line);
+}
+
+.gallery-end p {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 2px;
+}
+
+.loading-state,
+.empty-state {
+  text-align: center;
+  min-height: 340px;
+  padding: 64px 24px;
+  background: #f4eee5;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.loading-state p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 20px 0;
+}
+
+.loading-cup {
+  display: inline-flex;
+  color: var(--caramel);
+}
+
+.loading-cup svg {
+  width: 40px;
+  height: 40px;
+}
+
+.empty-state .eyebrow {
+  justify-content: center;
+  font-size: 9px;
+  margin: 20px 0 14px;
+}
+
+.empty-cup {
+  width: 46px;
+  height: 46px;
+  color: #a48c71;
+  stroke-width: 1;
+}
+
+.empty-state h3 {
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin: 14px 0;
+}
+
+.empty-state p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.9;
+  margin: 0 0 23px;
+}
+
+.empty-state .button {
+  min-height: 44px;
+  font-size: 12px;
+}
+
+.empty-art {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  color: var(--caramel);
+  font-family: var(--serif);
+  font-size: 24px;
+  border: 1px solid #bca184;
+  border-radius: 50%;
+}
+
+@media (max-width:1150px) {
+  .drink-grid {
+    gap: 16px;
+  }
+
+  .card-copy {
+    padding: 15px;
+  }
+
+  .toolbar {
+    gap: 18px;
+  }
+
+  .modes {
+    gap: 20px;
+  }
+
+  .search-box input {
+    width: 175px;
+  }
+
+  .section-heading h2>span {
+    display: block;
+    margin: 10px 0 0;
+  }
+}
+
+@media (max-width:850px) {
+  .toolbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .search-sort {
+    flex: 1;
+    justify-content: flex-end;
+  }
+
+  .search-box input {
+    width: 150px;
+  }
+
+  .sort-box select {
+    width: 139px;
+  }
+
+  .drink-grid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 16px;
+  }
+
+  .card-visual {
+    height: 160px;
+  }
+
+  .card-name {
+    font-size: 14px;
+    min-height: 45px;
+  }
+
+  .card-brand {
+    font-size: 9px;
+  }
+
+  .card-rating strong {
+    font-size: 23px;
+  }
+
+  .section-heading {
+    margin-bottom: 26px;
+  }
+}
+
+@media (max-width:650px) {
+  .section-heading {
+    gap: 14px;
+    align-items: flex-end;
+    margin-bottom: 23px;
+  }
+
+  .section-heading .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.8px;
+    margin-bottom: 12px;
+  }
+
+  .section-number {
+    margin-left: 3px;
+  }
+
+  .section-heading h2>span {
+    font-size: 10px;
+    margin-top: 10px;
+    letter-spacing: 0;
+  }
+
+  .random-button {
+    min-height: 40px;
+    font-size: 10px;
+    padding: 0 10px;
+    gap: 6px;
+    white-space: nowrap;
+    border-radius: 5px;
+    letter-spacing: 0;
+  }
+
+  .random-button svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .random-button>span {
+    margin-left: 1px;
+    font-size: 14px;
+  }
+
+  .toolbar {
+    gap: 17px;
+    margin-bottom: 20px;
+  }
+
+  .modes {
+    gap: 25px;
+    min-height: 40px;
+  }
+
+  .modes button {
+    font-size: 13px;
+    padding: 10px 0;
+  }
+
+  .modes button>span {
+    font-size: 9px;
+    padding: 0 5px;
+    line-height: 17px;
+  }
+
+  .modes button svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .search-sort {
+    width: 100%;
+    flex-basis: 100%;
+    gap: 8px;
+  }
+
+  .search-box {
+    flex: 1;
+    min-width: 0;
+    height: 42px;
+    padding: 0 10px;
+    gap: 7px;
+  }
+
+  .search-box input {
+    width: 100%;
+    font-size: 10px;
+  }
+
+  .search-box svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .sort-box select {
+    width: 126px;
+    font-size: 10px;
+    height: 42px;
+    padding-left: 10px;
+    padding-right: 19px;
+  }
+
+  .brand-filters {
+    gap: 7px;
+    padding-top: 18px;
+  }
+
+  .brand-filters button {
+    font-size: 10px;
+    min-height: 32px;
+    padding: 7px 10px;
+    border-radius: 4px;
+  }
+
+  .brand-filters button>span {
+    font-size: 9px;
+    margin-left: 6px;
+  }
+
+  .results-bar {
+    min-height: 53px;
+  }
+
+  .results-bar>p {
+    font-size: 10px;
+  }
+
+  .reset-button {
+    font-size: 10px;
+  }
+
+  .drink-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 12px;
+  }
+
+  .drink-card {
+    border-radius: 9px;
+  }
+
+  .card-visual {
+    height: 143px;
+  }
+
+  .card-visual:before {
+    width: 115px;
+    height: 115px;
+    top: 14px;
+  }
+
+  .card-visual:after {
+    width: 141px;
+    height: 141px;
+    top: 1px;
+  }
+
+  .card-cup {
+    width: 102px;
+    height: 123px;
+  }
+
+  .card-index {
+    font-size: 8px;
+    top: 12px;
+    left: 12px;
+  }
+
+  .perfect-badge {
+    top: 9px;
+    right: 8px;
+    font-size: 8px;
+    padding: 4px 5px;
+    gap: 3px;
+  }
+
+  .perfect-badge svg {
+    width: 8px;
+    height: 8px;
+  }
+
+  .visual-caption {
+    font-size: 7px;
+    right: 8px;
+    bottom: 6px;
+    letter-spacing: .6px;
+  }
+
+  .card-copy {
+    padding: 13px 12px 12px;
+  }
+
+  .card-brand {
+    font-size: 9px;
+    letter-spacing: .6px;
+    margin-bottom: 5px;
+  }
+
+  .card-name {
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+    letter-spacing: 0;
+  }
+
+  .card-bottom {
+    margin-top: 9px;
+    padding-top: 9px;
+  }
+
+  .card-rating {
+    gap: 4px;
+  }
+
+  .card-rating strong {
+    font-size: 21px;
+  }
+
+  .card-rating svg {
+    width: 10px;
+    height: 10px;
+  }
+
+  .card-rating small {
+    font-size: 8px;
+  }
+
+  .card-arrow {
+    width: 23px;
+    height: 23px;
+  }
+
+  .gallery-end {
+    gap: 13px;
+    margin-top: 31px;
+  }
+
+  .gallery-end p {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .gallery-end>span {
+    width: 25px;
+  }
+
+  .gallery-section {
+    padding-bottom: 28px;
+  }
+
+  .empty-state {
+    padding: 45px 18px;
+    min-height: 310px;
+  }
+
+  .empty-state h3 {
+    font-size: 21px;
+  }
+
+  .empty-state p {
+    font-size: 11px;
+  }
+
+  .loading-state {
+    min-height: 280px;
+  }
+}
+
+@media (max-width:355px) {
+  .section-heading {
+    gap: 8px;
+  }
+
+  .section-heading h2 {
+    font-size: 21px;
+  }
+
+  .section-heading h2>span {
+    font-size: 9px;
+  }
+
+  .random-button {
+    font-size: 9px;
+    padding-inline: 8px;
+    gap: 4px;
+  }
+
+  .random-button>span {
+    display: none;
+  }
+
+  .search-box input {
+    font-size: 9px;
+  }
+
+  .sort-box select {
+    width: 114px;
+    font-size: 9px;
+  }
+
+  .card-visual {
+    height: 130px;
+  }
+
+  .card-name {
+    font-size: 12px;
+    min-height: 39px;
+  }
+
+  .card-copy {
+    padding: 12px 10px;
+  }
+
+  .perfect-badge {
+    font-size: 7px;
+    padding-inline: 4px;
+  }
+
+  .card-index {
+    left: 9px;
+    font-size: 7px;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .drink-card:hover .card-cup,
+  .drink-card:nth-child(2n) .card-cup,
+  .card-cup {
+    transform: none;
+  }
+
+  .random-button:hover {
+    transform: none;
+  }
+}
+
+/* Readable controls and source metadata at every supported viewport. */
+
+.random-button,
+.modes button,
+.search-box input,
+.sort-box select,
+.brand-filters button,
+.reset-button,
+.empty-state .button {
+  font-size: 14px;
+}
+
+.empty-state p,
+.loading-state p {
+  font-size: 16px;
+}
+
+.card-name {
+  font-size: 16px;
+  min-height: 52px;
+}
+
+.card-brand,
+.card-rating small,
+.brand-filters button>span,
+.results-bar>p,
+.section-heading h2>span,
+.gallery-end p {
+  font-size: 12px;
+}
+
+.card-detail {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.drink-card:hover .card-detail {
+  color: var(--caramel);
+}
+
+.search-sort {
+  min-width: 0;
+}
+
+.search-box {
+  min-width: 0;
+}
+
+.random-button {
+  min-height: 44px;
+}
+
+.brand-filters button {
+  min-height: 38px;
+}
+
+.sort-box select {
+  width: 170px;
+}
+
+.card-rating small {
+  font-size: 10px;
+}
+
+.card-copy {
+  padding-top: 17px;
+}
+
+.search-box input {
+  width: 220px;
+}
+
+@media (max-width:850px) {
+  .toolbar {
+    align-items: flex-start;
+  }
+
+  .search-sort {
+    justify-content: space-between;
+    width: 100%;
+    flex-basis: 100%;
+  }
+
+  .search-box {
+    flex: 1;
+  }
+
+  .search-box input {
+    width: 100%;
+  }
+}
+
+@media (max-width:650px) {
+  .section-heading {
+    flex-wrap: wrap;
+  }
+
+  .section-heading h2>span {
+    font-size: 12px;
+  }
+
+  .random-button {
+    font-size: 13px;
+    padding-inline: 12px;
+  }
+
+  .search-sort {
+    flex-wrap: wrap;
+  }
+
+  .search-box {
+    min-height: 44px;
+  }
+
+  .search-box input {
+    font-size: 14px;
+  }
+
+  .sort-box select {
+    font-size: 14px;
+    width: 158px;
+  }
+
+  .brand-filters button {
+    font-size: 14px;
+    padding: 8px 11px;
+  }
+
+  .brand-filters button>span {
+    font-size: 12px;
+  }
+
+  .card-name {
+    font-size: 16px;
+    min-height: 52px;
+  }
+
+  .card-brand {
+    font-size: 12px;
+  }
+
+  .card-copy {
+    padding: 15px 12px 13px;
+  }
+
+  .card-rating small {
+    font-size: 10px;
+  }
+
+  .results-bar>p {
+    font-size: 12px;
+  }
+
+  .empty-state p {
+    font-size: 14px;
+  }
+
+  .gallery-end p {
+    font-size: 11px;
+  }
+}
+
+@media (max-width:355px) {
+  .search-box {
+    flex-basis: 100%;
+  }
+
+  .sort-box,
+  .sort-box select {
+    width: 100%;
+  }
+
+  .card-copy {
+    padding-inline: 10px;
+  }
+
+  .card-name {
+    font-size: 15px;
+  }
+
+  .section-heading h2>span {
+    font-size: 12px;
+  }
+}
+
+.visual-caption {
+  font-size: 12px;
+}
+
+.visual-caption {
+  letter-spacing: 0;
+}
+
+.card-name {
+  font-size: 16px;
+}
+
+@media (max-width:650px) {
+  .visual-caption {
+    font-size: 10px;
+  }
+}
+
+/* Verified product photography. The hero alone retains decorative tea illustration. */
+
+.card-visual {
+  height: 206px;
+  background: #f4efe7;
+}
+
+.card-visual:before,
+.card-visual:after {
+  display: none;
+}
+
+.card-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 8px;
+  background: #fffdf9;
+  transition: transform .4s var(--ease);
+}
+
+.drink-card:hover .card-photo {
+  transform: scale(1.025);
+}
+
+.photo-missing {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 20px;
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* Overlay cover status without letting it shrink the image in the flex layout. */
+.card-photo + .photo-missing {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: inherit;
+}
+
+.image-count {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  z-index: 2;
+  background: #fffdf3ed;
+  border: 1px solid #e4d8c6;
+  border-radius: 5px;
+  padding: 5px 8px;
+  color: #645243;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.images-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  border: 1px solid #d6baa0;
+  border-radius: 8px;
+  background: #f6eadb;
+  margin: 0 0 20px;
+  padding: 15px 18px;
+}
+
+.images-error p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.images-error button {
+  font-size: 14px;
+  background: #fffaf3;
+  border: 1px solid #b89d82;
+  padding: 10px 14px;
+  border-radius: 5px;
+  color: var(--caramel);
+}
+
+@media (max-width:850px) {
+  .card-visual {
+    height: 185px;
+  }
+}
+
+@media (max-width:650px) {
+  .card-visual {
+    height: 166px;
+  }
+
+  .card-photo {
+    padding: 5px;
+  }
+
+  .image-count {
+    left: 8px;
+    top: 8px;
+    font-size: 10px;
+    padding: 4px 6px;
+  }
+
+  .photo-missing {
+    font-size: 12px;
+    padding: 14px;
+  }
+
+  .perfect-badge {
+    top: 8px;
+  }
+
+  .images-error {
+    padding: 13px;
+  }
+
+  .images-error p {
+    font-size: 13px;
+  }
+
+  .images-error button {
+    font-size: 14px;
+  }
+
+  .card-name {
+    font-size: 16px;
+  }
+}
+
+@media (max-width:355px) {
+  .card-visual {
+    height: 145px;
+  }
+
+  .image-count {
+    font-size: 9px;
+    padding: 4px 5px;
+    left: 6px;
+  }
+
+  .perfect-badge {
+    font-size: 7px;
+    right: 6px;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .drink-card:hover .card-photo {
+    transform: none;
+  }
+
+  .card-photo {
+    transition: none;
+  }
+}
