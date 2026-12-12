@@ -1,0 +1,348 @@
+{
+  "checkedAt": "2026-12-12",
+  "baseline": "2bc32dab4c1b73008b717c1ab571958ef589f861",
+  "additions": [
+    {
+      "entryId": "jg0czq-2",
+      "image": {
+        "sourcePage": "https://www.ubereats.com/ca/store/gong-cha-920-36-st-ne/l7vJ6FPAUH-2Ywh8CknOGw",
+        "originalUrl": "https://tb-static.uber.com/prod/image-proc/processed_images/4ca17da4aac11fbd77589d661d2f81d1/0fb376d1da56c05644450062d25c5c84.jpeg",
+        "sourceKind": "media",
+        "sourceTitle": "Uber Eats · 贡茶 椰果奶茶（加拿大卡尔加里 920 36 St NE）",
+        "matchedProduct": "椰果奶茶",
+        "alt": "贡茶椰果奶茶，红色竖标杯身，椰果铺在浅棕色奶茶上（加拿大门店）",
+        "width": 550,
+        "height": 824,
+        "localPath": "assets/drinks/online-round4/jg0czq-2-ue0-0.jpg",
+        "verified": true,
+        "verificationNote": "Gong Cha 加拿大卡尔加里 920 36 St NE店公开外卖菜单，商品名 Milk Tea with Coconut Jelly。菜单项内相邻的 imageUrl 和 title 精确对应。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。"
+      },
+      "proof": "Gong Cha 加拿大卡尔加里 920 36 St NE店公开外卖菜单，商品名 Milk Tea with Coconut Jelly。菜单项内相邻的 imageUrl 和 title 精确对应。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。",
+      "sha256": "aa9aafe35985427573cfd09a212cd11dd5ba5ad79edab2180e72a8ecc6b8494e"
+    },
+    {
+      "entryId": "jg0czq-2",
+      "image": {
+        "sourcePage": "https://www.ubereats.com/ca/store/gong-cha-2136-mcphillips-st/sEuWoaA9U_a46qAosG8nyA",
+        "originalUrl": "https://tb-static.uber.com/prod/image-proc/processed_images/638c492c2940ca44f10fa8c6afc400ea/a19bb09692310dfd41e49a96c424b3a6.jpeg",
+        "sourceKind": "media",
+        "sourceTitle": "Uber Eats · 贡茶 椰果奶茶（加拿大温尼伯 McPhillips St）",
+        "matchedProduct": "椰果奶茶",
+        "alt": "贡茶椰果奶茶，粉字品牌杯，方块椰果与红茶奶底（加拿大门店）",
+        "width": 550,
+        "height": 440,
+        "localPath": "assets/drinks/online-round4/jg0czq-2-ue1-0.jpg",
+        "verified": true,
+        "verificationNote": "Gong Cha 加拿大温尼伯 McPhillips St店公开外卖菜单，商品名 Milk Tea with Coconut Jelly。菜单项内相邻的 imageUrl 和 title 精确对应。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。"
+      },
+      "proof": "Gong Cha 加拿大温尼伯 McPhillips St店公开外卖菜单，商品名 Milk Tea with Coconut Jelly。菜单项内相邻的 imageUrl 和 title 精确对应。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。",
+      "sha256": "7e7aa11e207be4a9a2f705d5b248e6000c2c2ca9a10ae8180ab488a2d87ae737"
+    },
+    {
+      "entryId": "jg0czq-3",
+      "image": {
+        "sourcePage": "https://www.ubereats.com/ca/store/gong-cha-19045-main-st-se/VWhQO_jfVQOmZVCHcsKLzQ",
+        "originalUrl": "https://tb-static.uber.com/prod/image-proc/processed_images/7b9b32ccddab58e231d5e9857d3df63d/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+        "sourceKind": "media",
+        "sourceTitle": "Uber Eats · 贡茶 抹茶奶茶（加拿大卡尔加里 19045 Main St SE）",
+        "matchedProduct": "抹茶奶茶",
+        "alt": "贡茶抹茶奶茶，门店内的冰抹茶奶茶近景，背景是绿植（加拿大门店）",
+        "width": 586,
+        "height": 440,
+        "localPath": "assets/drinks/online-round4/jg0czq-3-cg2-1.jpg",
+        "verified": true,
+        "verificationNote": "Gong Cha 加拿大卡尔加里 19045 Main St SE店公开外卖菜单，商品名 Matcha Milk Tea。菜单项内相邻的 imageUrl 和 title 精确对应。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。"
+      },
+      "proof": "Gong Cha 加拿大卡尔加里 19045 Main St SE店公开外卖菜单，商品名 Matcha Milk Tea。菜单项内相邻的 imageUrl 和 title 精确对应。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。",
+      "sha256": "a5b9fe5edd6f96a7e558465d5665c0de8b36098b39ce1867115ff09f2a6c6c45"
+    },
+    {
+      "entryId": "jg0czq-3",
+      "image": {
+        "sourcePage": "https://www.ubereats.com/ca/store/gong-cha-920-36-st-ne/l7vJ6FPAUH-2Ywh8CknOGw",
+        "originalUrl": "https://tb-static.uber.com/prod/image-proc/processed_images/4f04b830a02e5512a4f68570d53372d4/0fb376d1da56c05644450062d25c5c84.jpeg",
+        "sourceKind": "media",
+        "sourceTitle": "Uber Eats · 贡茶 抹茶奶茶（加拿大卡尔加里 920 36 St NE）",
+        "matchedProduct": "抹茶奶茶",
+        "alt": "贡茶抹茶奶茶，深绿色茶汤和杯壁凝水，杯面是冰块（加拿大门店）",
+        "width": 550,
+        "height": 796,
+        "localPath": "assets/drinks/online-round4/jg0czq-3-ue0-1.jpg",
+        "verified": true,
+        "verificationNote": "Gong Cha 加拿大卡尔加里 920 36 St NE店公开外卖菜单，商品名 Matcha Milk Tea。菜单项内相邻的 imageUrl 和 title 精确对应。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。"
+      },
+      "proof": "Gong Cha 加拿大卡尔加里 920 36 St NE店公开外卖菜单，商品名 Matcha Milk Tea。菜单项内相邻的 imageUrl 和 title 精确对应。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。",
+      "sha256": "ab489bd0e53b986b60135c34dddf39342cd5173b23b0ad928ce4a6f8384137d4"
+    },
+    {
+      "entryId": "jg0czq-3",
+      "image": {
+        "sourcePage": "https://www.doordash.com/en/store/gong-cha-24889194/",
+        "originalUrl": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=1200,height=672,format=auto/https://doordash-static.s3.amazonaws.com/media/photosV2/d8e95474-97b8-443c-8e3b-4d7460f6048c-retina-large.JPG",
+        "sourceKind": "media",
+        "sourceTitle": "DoorDash · 贡茶 抹茶奶茶（加拿大卡尔加里）",
+        "matchedProduct": "抹茶奶茶",
+        "alt": "贡茶抹茶奶茶，白底正面浅绿色冰抹茶奶茶（加拿大门店）",
+        "width": 1195,
+        "height": 672,
+        "localPath": "assets/drinks/online-round4/jg0czq-3-ddm-1.jpg",
+        "verified": true,
+        "verificationNote": "Gong Cha 加拿大卡尔加里店公开外卖菜单，商品名 Matcha Milk Tea。同一菜单项 name 与 imageUrl 对应，描述表明已取消默认红豆配料。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。"
+      },
+      "proof": "Gong Cha 加拿大卡尔加里店公开外卖菜单，商品名 Matcha Milk Tea。同一菜单项 name 与 imageUrl 对应，描述表明已取消默认红豆配料。同品牌、同名饮品的地区版本，未确认与国内配方完全一致；非小程序截图。",
+      "sha256": "8e5e53565ef39308dac9513653809aac404c692c0d4ef5e7ca4d0b99b02d9186"
+    },
+    {
+      "entryId": "jg0czq-2",
+      "image": {
+        "sourcePage": "https://www.douyin.com/note/7470412414111026443",
+        "originalUrl": "https://www.douyin.com/note/7470412414111026443",
+        "sourceKind": "user",
+        "sourceTitle": "中国 贡茶 · 椰果奶茶与珍珠奶茶双杯推广",
+        "matchedProduct": "椰果奶茶",
+        "alt": "贡茶椰果奶茶，粉色背景的椰果杯顶与品名",
+        "width": 1080,
+        "height": 1920,
+        "localPath": "assets/drinks/online-round4/jg0czq-2-dy10-28-1.webp",
+        "verified": true,
+        "verificationNote": "抖音公开团购图文，首图（图集第 1 张）印有“椰果奶茶”，不是后面那张珍珠奶茶。以原公开图文页作为持久引用，临时 CDN 地址不公开。未认定为官方账号或小程序截图。"
+      },
+      "proof": "抖音公开团购图文，首图（图集第 1 张）印有“椰果奶茶”，不是后面那张珍珠奶茶。以原公开图文页作为持久引用，临时 CDN 地址不公开。未认定为官方账号或小程序截图。",
+      "sha256": "b1deaf0422916d74a3980cdd59e4023b783ae5aa1fae1a26a28b4cafbb52259a"
+    },
+    {
+      "entryId": "jg0czq-4",
+      "image": {
+        "sourcePage": "https://www.douyin.com/note/7457351910304058674",
+        "originalUrl": "https://www.douyin.com/note/7457351910304058674",
+        "sourceKind": "user",
+        "sourceTitle": "东方贡茶 · 芝士多肉葡萄（大杯）",
+        "matchedProduct": "芝士多肉葡萄奶盖",
+        "alt": "贡茶芝士多肉葡萄，紫色果肉和白色奶盖分层",
+        "width": 1080,
+        "height": 1920,
+        "localPath": "assets/drinks/online-round4/jg0czq-4-dy2-0-0.webp",
+        "verified": true,
+        "verificationNote": "抖音公开团购图文，第 1 张，图中文字明确品名、大杯和奶盖。以原公开图文页作为持久引用，临时 CDN 地址不公开。未认定为官方账号或小程序截图。"
+      },
+      "proof": "抖音公开团购图文，第 1 张，图中文字明确品名、大杯和奶盖。以原公开图文页作为持久引用，临时 CDN 地址不公开。未认定为官方账号或小程序截图。",
+      "sha256": "a4c6c05785dfbb7da10769e050311aabb97a49ab99eb8183f1a0a9958bc43c04"
+    },
+    {
+      "entryId": "BB08J2-6",
+      "image": {
+        "sourcePage": "https://www.smzdm.com/p/168720071/",
+        "originalUrl": "https://y.zdmimg.com/202602/14/698ff9d329e884089.jpg_a640.jpg",
+        "sourceKind": "media",
+        "sourceTitle": "什么值得买 · 益禾堂多肉百香葡萄美团商品图",
+        "matchedProduct": "多肉百香葡萄",
+        "alt": "益禾堂多肉百香葡萄，红色宣传图中的分层果茶和百香果",
+        "width": 267,
+        "height": 267,
+        "localPath": "assets/drinks/online-round4/BB08J2-6-cysp.jpg",
+        "verified": true,
+        "verificationNote": "标题、购买步骤与图片 alt 明确同名同品牌，2026-02-14。与原来的白底单杯为不同设计和杯体。"
+      },
+      "proof": "标题、购买步骤与图片 alt 明确同名同品牌，2026-02-14。与原来的白底单杯为不同设计和杯体。",
+      "sha256": "4294cd734b5616ee818864c20433515aed827994d6079e206d14d1a951107e0e"
+    },
+    {
+      "entryId": "BB08J2-6",
+      "image": {
+        "sourcePage": "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=206045939",
+        "originalUrl": "https://dimg04.c-ctrip.com/images/1me3a12000onlua0eC7B6.jpg?proc=source/tripcommunity&_fr=wc",
+        "sourceKind": "user",
+        "sourceTitle": "携程 · 益禾堂万民金海城店多肉百香葡萄实拍",
+        "matchedProduct": "多肉百香葡萄",
+        "alt": "多肉百香葡萄，木桌上的益禾堂绿色杯身与葡萄色果茶",
+        "width": 1632,
+        "height": 2449,
+        "localPath": "assets/drinks/online-round4/BB08J2-6-ctpg2.jpg",
+        "verified": true,
+        "verificationNote": "2025-10-01，携程笔记 206045939 明确只点一杯多肉百香葡萄。图集第 3 张为正面实拍，保留原平台标记，非第 1 张门店外景。"
+      },
+      "proof": "2025-10-01，携程笔记 206045939 明确只点一杯多肉百香葡萄。图集第 3 张为正面实拍，保留原平台标记，非第 1 张门店外景。",
+      "sha256": "0db26bfc2dfbf6ac77c58c76857bd55b5e6896d43fbf9b12555a84bfcfc38823"
+    },
+    {
+      "entryId": "BB08J2-4",
+      "image": {
+        "sourcePage": "https://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_5983820554687077194",
+        "originalUrl": "https://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_5983820554687077194",
+        "sourceKind": "user",
+        "sourceTitle": "百度图文 · 益禾堂冰暴葡萄实测",
+        "matchedProduct": "冰暴葡萄",
+        "alt": "手持益禾堂冰暴葡萄，果色杯套上方是紫红色的葡萄冰沙",
+        "width": 993,
+        "height": 1323,
+        "localPath": "assets/drinks/online-round4/BB08J2-4-z44-18.jpg",
+        "verified": true,
+        "verificationNote": "来源正文和杯上品名均为益禾堂冰暴葡萄。图文第 1 张，杯套遮住了大部分贴签，只可见短取餐序号和品名，未见姓名、电话、地址或完整订单号。保留原图，以图文页持久引用。"
+      },
+      "proof": "来源正文和杯上品名均为益禾堂冰暴葡萄。图文第 1 张，杯套遮住了大部分贴签，只可见短取餐序号和品名，未见姓名、电话、地址或完整订单号。保留原图，以图文页持久引用。",
+      "sha256": "9334b68a17be3cd1f8586c9e936118b77927b2bedb22ccfd414811af41ba0143"
+    },
+    {
+      "entryId": "k7qook-3",
+      "image": {
+        "sourcePage": "https://www.douyin.com/video/7472645435434339638",
+        "originalUrl": "https://www.douyin.com/video/7472645435434339638",
+        "sourceKind": "user",
+        "sourceTitle": "兔小咩 · 沪上阿姨椰果奶茶与波波奶茶双杯推广",
+        "matchedProduct": "椰果奶茶",
+        "alt": "沪上阿姨门店前，两款大杯奶茶同框的推广视频实拍",
+        "width": 576,
+        "height": 1024,
+        "localPath": "assets/drinks/online-round4/k7qook-3-hsuse-14.097.png",
+        "verified": true,
+        "verificationNote": "2025-02-18 抖音视频：标题明确椰果奶茶与波波奶茶，第 11–12 秒字幕同时介绍两款，第 14.1 秒两杯同框。为两款商品的共同推广图，不区分不透明杯的左右口味。整帧仅计一张，非小程序。"
+      },
+      "proof": "2025-02-18 抖音视频：标题明确椰果奶茶与波波奶茶，第 11–12 秒字幕同时介绍两款，第 14.1 秒两杯同框。为两款商品的共同推广图，不区分不透明杯的左右口味。整帧仅计一张，非小程序。",
+      "sha256": "c4610bec148ca22e599175c4981d09dedb989b95b817c76e62c018602eae5e1a"
+    },
+    {
+      "entryId": "BB08J2-3",
+      "image": {
+        "sourcePage": "https://socialbeta.com/campaign/21345",
+        "originalUrl": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/198246-1718338386.jpg",
+        "sourceTitle": "SocialBeta：益禾堂王者荣耀联名鲜榨西瓜汁套餐海报",
+        "sourceKind": "media",
+        "matchedProduct": "鲜榨西瓜汁",
+        "alt": "益禾堂鲜榨西瓜汁联名套餐海报，上方红色杯清楚标鲜榨西瓜汁，含联名周边",
+        "width": 750,
+        "height": 1334,
+        "localPath": "assets/drinks/online-round4/BB08J2-3-watermelon-collab.jpg",
+        "verified": true,
+        "verificationNote": "报道明确列鲜榨西瓜汁、蜜桃摇摇奶砖等四款；海报上方单杯旁文字和套餐文字均写鲜榨西瓜汁。不同于现有白底商品图和2026吃瓜攻略；保持完整套餐海报仅计1图，不拆算或当作小程序截图。"
+      },
+      "proof": "报道明确列鲜榨西瓜汁、蜜桃摇摇奶砖等四款；海报上方单杯旁文字和套餐文字均写鲜榨西瓜汁。不同于现有白底商品图和2026吃瓜攻略；保持完整套餐海报仅计1图，不拆算或当作小程序截图。",
+      "sha256": "8b79bfb311c19d02674d7a5a0093b7c617f15a6c2f93ecfdb03cf2481142b971"
+    },
+    {
+      "entryId": "BB08J2-4",
+      "image": {
+        "sourcePage": "https://baijiahao.baidu.com/s?id=1767011127311682876&wfr=spider&for=pc",
+        "originalUrl": "https://pics1.baidu.com/feed/8326cffc1e178a82a6613531dfa64881a877e877.jpeg@f_auto",
+        "sourceTitle": "奶茶雪糕的快乐：益禾堂冰暴葡萄旧版商品海报（2023）",
+        "sourceKind": "media",
+        "matchedProduct": "冰暴葡萄",
+        "alt": "益禾堂冰暴葡萄旧版蓝紫背景商品海报，旁有葡萄与冰块",
+        "width": 500,
+        "height": 666,
+        "localPath": "assets/drinks/online-round4/BB08J2-4-icegrape-poster.jpg",
+        "verified": true,
+        "verificationNote": "来源全文第④段精确介绍益禾堂冰暴葡萄，紧随正文图片清楚标冰暴葡萄，不是前文冰暴芝芝/酸奶/雪顶版本；保存实际正文图片URL，不依赖搜索缩略图。2023杯型无奶盖尖顶、不同于已收录2026白底奶盖杯。"
+      },
+      "proof": "来源全文第④段精确介绍益禾堂冰暴葡萄，紧随正文图片清楚标冰暴葡萄，不是前文冰暴芝芝/酸奶/雪顶版本；保存实际正文图片URL，不依赖搜索缩略图。2023杯型无奶盖尖顶、不同于已收录2026白底奶盖杯。",
+      "sha256": "7de9b05cb3ddb04d73ce835717e425d27847ae216b88eaad6cdeeebeb27a6d7a"
+    },
+    {
+      "entryId": "BB08J2-17",
+      "image": {
+        "sourcePage": "https://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_5017022363851444140",
+        "originalUrl": "https://gips2.baidu.com/it/u=3621821350,3840152620&fm=3074&app=3074&f=JPEG?w=1164&h=1491&type=normal&func=T?x-bce-process=image/auto-orient,o_1/watermark,image_NDU0ZjAyZDU5YjQ1LnBuZw==,bucket_searchbox,w_35,text_QOS4gOWQjeeUn-a0u-WFheWunueahOi_h-Wuog==,type_RlpMYW5UaW5nSGVp,size_35,x_23,y_23,interval_4,color_FFFFFF,effect_softoutline,shc_000000,blr_2,align_1",
+        "sourceTitle": "百度公开图文·思想的野马：益禾堂洛神红山楂椰果加料实拍（转载）",
+        "sourceKind": "media",
+        "matchedProduct": "洛神红山楂",
+        "alt": "益禾堂洛神红山楂椰果加料实拍，两只绿色封口高杯置于年节背景前",
+        "width": 1164,
+        "height": 1491,
+        "localPath": "assets/drinks/online-round4/BB08J2-17-hawthorn-coconut-top.jpg",
+        "verified": true,
+        "verificationNote": "公开页面window.jsonData.data.pageInfo.head.title明确洛神红山楂，写5分糖加一份椰果；content.data.image_items[1].original.url精确对应原图。只收录这一完整构图一次，不复制同页缩图或其他排列。不收含取餐号/收据的第0图；本图仅有品牌客服电话，无个人订单。原图保留转载边框和水印，保守标media。"
+      },
+      "proof": "公开页面window.jsonData.data.pageInfo.head.title明确洛神红山楂，写5分糖加一份椰果；content.data.image_items[1].original.url精确对应原图。只收录这一完整构图一次，不复制同页缩图或其他排列。不收含取餐号/收据的第0图；本图仅有品牌客服电话，无个人订单。原图保留转载边框和水印，保守标media。",
+      "sha256": "64034ab3a566af4d46114797b746b7432886b3c8149a7a7e714fe8eabd365de9"
+    },
+    {
+      "entryId": "k7qook-3",
+      "image": {
+        "sourcePage": "https://jianghu.taobao.com/guanglocal/47608_b9cb879f7e048b2b773cc934b5ec808f",
+        "originalUrl": "https://img.alicdn.com/i1/2218228675752/O1CN01hqPKir1sMTBhsbCcK_!!4611686018427385000-0-item_pic.jpg",
+        "sourceTitle": "淘江湖·精选折扣播：沪上阿姨椰果奶茶/波波奶茶促销海报",
+        "sourceKind": "media",
+        "matchedProduct": "椰果奶茶",
+        "alt": "沪上阿姨椰果奶茶与波波奶茶二选一商品海报，左杯椰果奶茶",
+        "width": 1600,
+        "height": 1600,
+        "localPath": "assets/drinks/online-round4/k7qook-3-coconut-promo.jpg",
+        "verified": true,
+        "verificationNote": "来源公开帖两处IMG src包含精确商品原图，图上明确沪上阿姨以及椰果奶茶大杯/波波奶茶大杯，左杯可见白色椰果、右杯是黑珍珠不混称。2025新豹头杯，不同于现有2019旧版图；完整双杯图仅计1张。"
+      },
+      "proof": "来源公开帖两处IMG src包含精确商品原图，图上明确沪上阿姨以及椰果奶茶大杯/波波奶茶大杯，左杯可见白色椰果、右杯是黑珍珠不混称。2025新豹头杯，不同于现有2019旧版图；完整双杯图仅计1张。",
+      "sha256": "7fbb2fd4a840c003bffc3b431bf15b719d83df1daece04385aefe7c71c5df5ef"
+    },
+    {
+      "entryId": "ijhxkf-2",
+      "image": {
+        "sourcePage": "https://www.douyin.com/video/7510998256499887370",
+        "originalUrl": "https://www.douyin.com/video/7510998256499887370",
+        "sourceKind": "user",
+        "sourceTitle": "觅食姐妹：萃春疯西瓜脆啵啵迷你杯户外实拍",
+        "matchedProduct": "西瓜脆啵啵",
+        "alt": "萃春疯西瓜脆啵啵迷你杯，花坛前实拍视频原帧",
+        "width": 576,
+        "height": 1024,
+        "localPath": "assets/drinks/online-round4/ijhxkf-2-melon-0-frame.png",
+        "verified": true,
+        "verificationNote": "2025-06-01 23:09发布，题名明确萃春疯西瓜脆啵啵及迷你杯，实际576×1024公开播放视频约1.153秒原帧，绿植花坛背景红色游泳圈托盘，和既有商品目录图不同。 普通Chrome无头Playwright正常加载公开页，仅点击页面提供的可关闭高清登录推广弹窗X，未登录、不使用Computer Use、无私有接口、无反检测或绕过。原帧通过video.videoWidth/videoHeight等尺寸canvas drawImage捕获，未裁切、调色、放大或生成；每源只计1张。source URL使用持久视频页，具体临时媒体地址及capture参数保存在melon-capture.json/源HTML。"
+      },
+      "proof": "2025-06-01 23:09发布，题名明确萃春疯西瓜脆啵啵及迷你杯，实际576×1024公开播放视频约1.153秒原帧，绿植花坛背景红色游泳圈托盘，和既有商品目录图不同。 普通Chrome无头Playwright正常加载公开页，仅点击页面提供的可关闭高清登录推广弹窗X，未登录、不使用Computer Use、无私有接口、无反检测或绕过。原帧通过video.videoWidth/videoHeight等尺寸canvas drawImage捕获，未裁切、调色、放大或生成；每源只计1张。source URL使用持久视频页，具体临时媒体地址及capture参数保存在melon-capture.json/源HTML。",
+      "sha256": "7bf2c3e634115eea3b9a433934a6131984b58a2e63a1bec2b9f52616b68e5fed"
+    },
+    {
+      "entryId": "ijhxkf-2",
+      "image": {
+        "sourcePage": "https://www.douyin.com/video/7515071992023764281",
+        "originalUrl": "https://www.douyin.com/video/7515071992023764281",
+        "sourceKind": "user",
+        "sourceTitle": "柠檬精：萃春疯西瓜脆啵啵杯装推广视频实拍",
+        "matchedProduct": "西瓜脆啵啵",
+        "alt": "萃春疯西瓜脆啵啵，蓝色背景白桌上插吸管的实拍视频原帧",
+        "width": 576,
+        "height": 1024,
+        "localPath": "assets/drinks/online-round4/ijhxkf-2-melon-1-time-2.0.png",
+        "verified": true,
+        "verificationNote": "2025-06-12 22:37发布，题名明确萃春疯·西瓜脆啵啵，实际576×1024公开播放视频2.0秒原帧，蓝背景白桌面插吸管镜头，杯身品牌文字清晰，视频本身标广告，和迷你杯及既有目录图是独立画面。 普通Chrome无头Playwright正常加载公开页，仅点击页面提供的可关闭高清登录推广弹窗X，未登录、不使用Computer Use、无私有接口、无反检测或绕过。原帧通过video.videoWidth/videoHeight等尺寸canvas drawImage捕获，未裁切、调色、放大或生成；每源只计1张。source URL使用持久视频页，具体临时媒体地址及capture参数保存在melon-capture.json/源HTML。"
+      },
+      "proof": "2025-06-12 22:37发布，题名明确萃春疯·西瓜脆啵啵，实际576×1024公开播放视频2.0秒原帧，蓝背景白桌面插吸管镜头，杯身品牌文字清晰，视频本身标广告，和迷你杯及既有目录图是独立画面。 普通Chrome无头Playwright正常加载公开页，仅点击页面提供的可关闭高清登录推广弹窗X，未登录、不使用Computer Use、无私有接口、无反检测或绕过。原帧通过video.videoWidth/videoHeight等尺寸canvas drawImage捕获，未裁切、调色、放大或生成；每源只计1张。source URL使用持久视频页，具体临时媒体地址及capture参数保存在melon-capture.json/源HTML。",
+      "sha256": "0dda1e025b4af37630a168af78edcf2a447cf9ede6f4424d5bc5084768903240"
+    },
+    {
+      "entryId": "m0huqo-14",
+      "image": {
+        "sourcePage": "https://www.dianping.com/shop/G26XFa0iN4Qh32dt/photos?pg=3",
+        "originalUrl": "https://p1.meituan.net/ugcshaitu/2bc86aaee54db91226c552ddf4b5b0dd124189.jpg",
+        "sourceKind": "user",
+        "sourceTitle": "大众点评·鱼灼西红柿：蜜雪冰城老车站店柠檬绿茶实拍",
+        "matchedProduct": "柠檬绿茶",
+        "alt": "蜜雪冰城柠檬绿茶用户标注实拍，透明品牌杯置于店内木桌",
+        "width": 863,
+        "height": 1154,
+        "localPath": "assets/drinks/online-round4/m0huqo-14-lemon-dp3-2.jpg",
+        "verified": true,
+        "verificationNote": "大众点评蜜雪冰城思南县老车站店公开相册第3页，照片3619502222；img alt与同一data-index=2的h3标题均为“柠檬绿茶”，上传者鱼灼西红柿，2022-11-26。原图为店内木桌上的独立真实饮品照，品牌杯身明确，与现有两张设计商品图不同，未裁切改图。图片正面未显示清晰柠檬片，商品名依据上传者标注，非品牌官方或小程序截图；此限制已明确给主智能体独立选择。"
+      },
+      "proof": "大众点评蜜雪冰城思南县老车站店公开相册第3页，照片3619502222；img alt与同一data-index=2的h3标题均为“柠檬绿茶”，上传者鱼灼西红柿，2022-11-26。原图为店内木桌上的独立真实饮品照，品牌杯身明确，与现有两张设计商品图不同，未裁切改图。图片正面未显示清晰柠檬片，商品名依据上传者标注，非品牌官方或小程序截图；此限制已明确给主智能体独立选择。",
+      "sha256": "d0fa29256811fbed5fef52b6db4cd8cef6887f654eed8b47eed5fecf7623c29d"
+    },
+    {
+      "entryId": "m0huqo-6",
+      "image": {
+        "sourcePage": "https://www.bilibili.com/video/BV1oy3RzcEX2/",
+        "originalUrl": "https://i1.hdslb.com/bfs/archive/f7dd2c595c73a43a891213b552bafeeafe07748d.jpg",
+        "sourceKind": "user",
+        "sourceTitle": "B站·走着吃的糖炒栗子：蜜雪冰城新品青提肉多多实拍封面",
+        "matchedProduct": "青提肉多多",
+        "alt": "蜜雪冰城青提肉多多实拍，木桌上的绿色城市杯与鲍师傅蛋糕同框（原视频封面整图）",
+        "width": 959,
+        "height": 540,
+        "localPath": "assets/drinks/online-round4/m0huqo-6-qingti-bili-cover.jpg",
+        "verified": true,
+        "verificationNote": "B站用户“走着吃的糖炒栗子”的2025-07-05测评《鲍师傅新品鸭奶蛋糕 蜜雪冰城新品青提肉多多》原视频封面。公开网页requests HTTP200，og:image与原图URL一致。人工查看完整封面：右侧木桌上绿色青提饮品、杯底有果肉和晶球，品牌城市景点杯身、红色封膜，左侧为蛋糕。区别既有白底目录图和“寒念初”另一张杯子实拍。保留整幅封面不裁切，整张只计1图，不宣称官方来源或小程序截图；未下载视频。"
+      },
+      "proof": "B站用户“走着吃的糖炒栗子”的2025-07-05测评《鲍师傅新品鸭奶蛋糕 蜜雪冰城新品青提肉多多》原视频封面。公开网页requests HTTP200，og:image与原图URL一致。人工查看完整封面：右侧木桌上绿色青提饮品、杯底有果肉和晶球，品牌城市景点杯身、红色封膜，左侧为蛋糕。区别既有白底目录图和“寒念初”另一张杯子实拍。保留整幅封面不裁切，整张只计1图，不宣称官方来源或小程序截图；未下载视频。",
+      "sha256": "b7ed454f4601bcb67b0d041c4cf4a559b286c52d8e3d0c3234ec7bd67582938d"
+    }
+  ]
+}

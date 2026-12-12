@@ -26,8 +26,8 @@ test('production image manifest covers the exact real rating IDs and records cur
   assert.equal(manifest.entries.length, 50);
   assert.deepEqual(manifest.entries.map(entry => entry.entryId), data.entries.map(entry => entry.id));
   const counts = manifest.entries.map(entry => entry.images.length);
-  assert.equal(counts.reduce((sum, count) => sum + count, 0), 117);
-  assert.deepEqual([0, 1, 2, 3].map(count => counts.filter(value => value === count).length), [6, 5, 5, 34]);
+  assert.equal(counts.reduce((sum, count) => sum + count, 0), 136);
+  assert.deepEqual([0, 1, 2, 3].map(count => counts.filter(value => value === count).length), [3, 2, 1, 44]);
   for (const entry of manifest.entries) {
     assert.equal(typeof entry.missingReason, 'string');
     if (entry.images.length < 3) assert.ok(entry.missingReason.trim(), entry.entryId);
