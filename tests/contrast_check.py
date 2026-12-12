@@ -1,11 +1,10 @@
 import json
-from pathlib import Path
 from playwright.sync_api import sync_playwright
-ROOT=Path(__file__).resolve().parents[1]
+from support import BASE, E, launch_browser
 with sync_playwright() as p:
-    browser=p.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',headless=True)
+    browser=launch_browser(p)
     page=browser.new_page(viewport={'width':1440,'height':1000},reduced_motion='reduce')
-    page.goto('http://127.0.0.1:4173');page.locator('.drink-card').first.wait_for()
+    page.goto(BASE);page.locator('.drink-card').first.wait_for()
     samples=page.evaluate('''() => {
       const selectors=['.hero-description','.hero-footnote','.site-header nav a','.button.primary','.text-button','.stat span','.snapshot small','.search-box input','.sort-box select','.brand-filters button','.card-name','.card-brand','.card-detail','.photo-missing','.gallery-end p','footer p'];
       const rgb=v=>v.match(/[\\d.]+/g).map(Number);
@@ -17,7 +16,7 @@ with sync_playwright() as p:
         return {selector,color:style.color,background:bg.slice(0,3),ratio:(Math.max(a,b)+.05)/(Math.min(a,b)+.05)};
       });
     }''')
-    (ROOT/'evidence/contrast.json').write_text(json.dumps(samples,indent=2),encoding='utf-8')
+    (E/'contrast.json').write_text(json.dumps(samples,indent=2),encoding='utf-8')
     assert all(s['ratio']>=4.5 for s in samples),samples
     browser.close()
     print(f"PASS {len(samples)} representative computed text styles; minimum contrast {min(s['ratio'] for s in samples):.2f}:1")

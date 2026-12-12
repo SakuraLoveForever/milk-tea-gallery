@@ -1,18 +1,17 @@
-import json, time, statistics
-from pathlib import Path
+import json, statistics
 from playwright.sync_api import sync_playwright, expect
-ROOT=Path(__file__).resolve().parents[1]
-E=ROOT/'evidence'; E.mkdir(exist_ok=True)
-BASE='http://127.0.0.1:4173'
+from support import BASE, E, ROOT, launch_browser
 DATA=json.loads((ROOT/'dist/data.json').read_text(encoding='utf-8-sig'))
 def run():
   with sync_playwright() as p:
-    browser=p.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',headless=True)
+    browser=launch_browser(p)
     page=browser.new_page(viewport={'width':1440,'height':1000},device_scale_factor=1)
     errors=[]; page.on('pageerror',lambda e:errors.append(str(e)))
     page.goto(BASE)
     expect(page.get_by_role('heading',name='每一口， 都有偏爱。')).to_be_visible()
     expect(page.locator('.drink-card')).to_have_count(50)
+    manifest=json.loads((ROOT/'dist/images.json').read_text(encoding='utf-8-sig'))
+    expect(page.locator('.image-count')).to_have_count(sum(any(photo['verified'] for photo in entry['images']) for entry in manifest['entries']))
     page.wait_for_timeout(900)
     page.screenshot(path=str(E/'desktop.png'),full_page=True)
     page.screenshot(path=str(E/'desktop-hero.png'))
@@ -52,6 +51,16 @@ def run():
     page.keyboard.press('Tab'); expect(page.locator('#close-detail')).to_be_focused()
     assert page.evaluate('document.querySelector("dialog").contains(document.activeElement)')
     page.keyboard.press('Escape'); expect(page.locator('.drink-card').first).to_be_focused()
+    # A completed normal exit must not leave an invisible dialog after motion is reduced.
+    page.emulate_media(reduced_motion='reduce')
+    page.locator('.drink-card').first.click()
+    expect(page.locator('dialog')).to_have_js_property('open',True)
+    expect(page.locator('dialog')).to_have_css('opacity','1')
+    expect(page.locator('dialog')).to_have_css('transform','none')
+    expect(page.locator('#close-detail')).to_be_focused()
+    page.keyboard.press('Escape'); expect(page.locator('dialog')).not_to_be_visible()
+    expect(page.locator('.drink-card').first).to_be_focused()
+    page.emulate_media(reduced_motion='no-preference')
     for i in range(20):
       page.locator('#search').fill('葡萄' if i%2 else '')
       page.locator('#sort').select_option('asc' if i%2 else 'desc')
@@ -67,6 +76,7 @@ def run():
       page.evaluate('(n)=>sample.latencies.push(n)',latency)
       if i<12:
         page.locator('#random').click();page.keyboard.press('Escape')
+        expect(page.locator('dialog')).not_to_be_visible()
     metrics=page.evaluate('''()=>{cancelAnimationFrame(frameId);observer.disconnect();return {...sample,payload:performance.getEntriesByType('resource').map(r=>({name:r.name.split('/').pop(),bytes:r.transferSize,duration:r.duration}))}}''')
     frames=metrics['frames']; latencies=metrics['latencies']
     percentile=lambda v,n:sorted(v)[min(len(v)-1,int(len(v)*n))]
@@ -86,6 +96,7 @@ def run():
         expect(page.locator('dialog')).not_to_be_visible()
       page.locator('#search').fill('益禾堂');expect(page.locator('.drink-card')).to_have_count(next(b['count'] for b in DATA['brands'] if b['name']=='益禾堂'))
       page.locator('#reset').click()
+    page.close()
     # Reduced motion also applies on initial load, not only preference changes.
     quiet=browser.new_page(reduced_motion='reduce');quiet.goto(BASE)
     expect(quiet.locator('.drink-card')).to_have_count(50)
@@ -99,6 +110,7 @@ def run():
     failure.goto(BASE);expect(failure.locator('#load-error')).to_be_visible()
     expect(failure.locator('#perfect')).to_be_disabled()
     failure.unroute('**/data.json');failure.locator('#retry').click();expect(failure.locator('.drink-card')).to_have_count(50)
+    failure.close()
     assert not errors,errors
     browser.close()
     print(json.dumps({'result':'PASS','checks':'source/brands/search/perfect/sort/random/dialog/keyboard/rapid updates/reduced motion/overflow/error retry','performance':metrics['summary']},ensure_ascii=False))

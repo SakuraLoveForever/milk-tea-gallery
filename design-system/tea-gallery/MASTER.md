@@ -35,6 +35,8 @@ Primary design reference: UI UX Pro Max design-system workflow and UX checklist:
 ## Accessibility and states
 Semantic headings/nav/buttons; visible focus; named search and sort controls; aria-pressed filters; results-count live region; decorative SVG aria-hidden. Native dialog gets accessible title, trapped focus and restore. Loading/error state for data fetch, retry on genuine fetch error; no catch-all hiding errors. Disabled random action communicates empty results. Data inserted with textContent, not unsafe HTML.
 
+Photo metadata is optional for browsing ratings. Keep the same image frame while loading, on failure, and for a confirmed missing photo; label these states distinctly. Never disable rating controls while waiting for the image manifest. Late arrivals and retries update the card and any open detail in place, without changing the active filters, stealing focus or replaying the dialog entrance.
+
 ## Verification / acceptance
 1. Reconcile all 50 records against raw evidence by worksheet id and source row, and all 14 brand counts. All figures computed, no hardcoded fake ratings. Original decimal scores preserved.
 2. Tests demonstrate search, each brand, 古茗 empty, five perfect picks, reset, descending/ascending order, tie stability, random filtered selection, dialog close/Escape/focus restore, rapid filter changes and fetch error/retry.

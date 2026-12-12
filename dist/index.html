@@ -8,6 +8,9 @@
   <title>一口好心情 · 奶茶品鉴馆</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles/editorial.css">
+  <link rel="stylesheet" href="styles/collection.css">
+  <link rel="stylesheet" href="styles/detail.css">
   <script src="vendor/motion.js" defer></script>
   <script type="module" src="app.js"></script>
 </head>
@@ -79,22 +82,103 @@
         <div class="art-spark spark-one">✧</div><div class="art-spark spark-two">✦</div>
       </div>
     </section>
-    <section class="collection-intro wrap" aria-label="收藏统计"><p>一杯一记，<br><em>都是生活的小确幸。</em></p><div class="stat"><strong id="stat-drinks">—</strong><span>杯真实评分</span></div><div class="stat"><strong id="stat-brands">—</strong><span>个茶饮品牌</span></div><div class="stat"><strong id="stat-average">—</strong><span>平均偏爱 / 5</span></div><div class="snapshot"><span class="status-dot"></span> 私人品鉴手账<small>腾讯文档快照 · 2026.12.03</small></div></section>
-    <section class="gallery-section" id="collection" aria-labelledby="gallery-title"><div class="wrap">
-      <div class="section-heading"><div><p class="eyebrow">THE TASTE ARCHIVE <span class="section-number">/ 01</span></p><h2 id="gallery-title">我的饮品收藏<span>每一杯，都有自己的位置。</span></h2></div><button id="random" class="button random-button" disabled><svg><use href="#icon-star"/></svg>今天喝什么</button></div>
-      <div class="toolbar"><div class="modes" role="group" aria-label="评分筛选"><button id="all-mode" aria-pressed="true" disabled>全部收藏</button><button id="perfect" aria-pressed="false" disabled><svg><use href="#icon-star"/></svg>满分偏爱 <span id="perfect-count">—</span></button></div><div class="search-sort"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="找一杯心动，或一个品牌" aria-label="搜索饮品或品牌" disabled></label><label class="sort-box"><span class="sr-only">排序方式</span><select id="sort" disabled><option value="desc">评分从高到低</option><option value="asc">评分从低到高</option><option value="source">原始手账顺序</option></select></label></div></div>
-      <div id="brands" class="brand-filters" role="group" aria-label="品牌筛选"></div>
-      <div class="results-bar"><p id="result-count" aria-live="polite" aria-atomic="true">正在翻开茶饮手账…</p><button id="reset" class="reset-button" hidden>清除筛选 <span aria-hidden="true">×</span></button></div>
-      <div id="loading" class="loading-state"><span class="loading-cup"><svg><use href="#icon-cup"/></svg></span><p>好心情，正在倒入杯中…</p></div>
-      <div id="load-error" class="empty-state" hidden><span class="empty-art">!</span><h3>手账暂时没能翻开</h3><p>评分数据加载失败。请检查连接，再试一次。</p><button id="retry" class="button primary">重新加载</button></div>
-      <div id="empty" class="empty-state" hidden><svg class="empty-cup"><use href="#icon-cup"/></svg><span class="eyebrow">A LITTLE ROOM FOR MORE</span><h3 id="empty-title">这一页，等待新的心动。</h3><p id="empty-description"></p><button id="empty-reset" class="button primary">看看全部收藏</button></div>
-      <div id="images-error" class="images-error" hidden><p>图片资料加载失败，评分仍可浏览。</p><button id="images-retry">重新加载图片资料</button></div>
-      <div id="grid" class="drink-grid"></div>
-      <div class="gallery-end"><span></span><p>口味很私人，快乐很具体。</p><span></span></div>
-    </div></section>
+    <section class="collection-intro wrap" aria-label="收藏统计">
+      <p>一杯一记，<br><em>都是生活的小确幸。</em></p>
+      <div class="stat"><strong id="stat-drinks">—</strong><span>杯真实评分</span></div>
+      <div class="stat"><strong id="stat-brands">—</strong><span>个茶饮品牌</span></div>
+      <div class="stat"><strong id="stat-average">—</strong><span>平均偏爱 / 5</span></div>
+      <div class="snapshot"><span class="status-dot"></span> 私人品鉴手账<small>腾讯文档快照 · 2026.12.03</small></div>
+    </section>
+    <section class="gallery-section" id="collection" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE TASTE ARCHIVE <span class="section-number">/ 01</span></p>
+            <h2 id="gallery-title">我的饮品收藏<span>每一杯，都有自己的位置。</span></h2>
+          </div>
+          <button id="random" class="button random-button" disabled><svg><use href="#icon-star"/></svg>今天喝什么</button>
+        </div>
+        <div class="toolbar">
+          <div class="modes" role="group" aria-label="评分筛选">
+            <button id="all-mode" aria-pressed="true" disabled>全部收藏</button>
+            <button id="perfect" aria-pressed="false" disabled><svg><use href="#icon-star"/></svg>满分偏爱 <span id="perfect-count">—</span></button>
+          </div>
+          <div class="search-sort">
+            <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="找一杯心动，或一个品牌" aria-label="搜索饮品或品牌" disabled></label>
+            <label class="sort-box"><span class="sr-only">排序方式</span><select id="sort" disabled>
+              <option value="desc">评分从高到低</option>
+              <option value="asc">评分从低到高</option>
+              <option value="source">原始手账顺序</option>
+            </select></label>
+          </div>
+        </div>
+        <div id="brands" class="brand-filters" role="group" aria-label="品牌筛选"></div>
+        <div class="results-bar">
+          <p id="result-count" aria-live="polite" aria-atomic="true">正在翻开茶饮手账…</p>
+          <button id="reset" class="reset-button" hidden>清除筛选 <span aria-hidden="true">×</span></button>
+        </div>
+        <div id="loading" class="loading-state">
+          <span class="loading-cup"><svg><use href="#icon-cup"/></svg></span>
+          <p>好心情，正在倒入杯中…</p>
+        </div>
+        <div id="load-error" class="empty-state" hidden>
+          <span class="empty-art">!</span>
+          <h3>手账暂时没能翻开</h3>
+          <p>评分数据加载失败。请检查连接，再试一次。</p>
+          <button id="retry" class="button primary">重新加载</button>
+        </div>
+        <div id="empty" class="empty-state" hidden>
+          <svg class="empty-cup"><use href="#icon-cup"/></svg>
+          <span class="eyebrow">A LITTLE ROOM FOR MORE</span>
+          <h3 id="empty-title">这一页，等待新的心动。</h3>
+          <p id="empty-description"></p>
+          <button id="empty-reset" class="button primary">看看全部收藏</button>
+        </div>
+        <div id="images-error" class="images-error" hidden>
+          <p>图片资料加载失败，评分仍可浏览。</p>
+          <button id="images-retry">重新加载图片资料</button>
+        </div>
+        <div id="grid" class="drink-grid"></div>
+        <div class="gallery-end"><span></span><p>口味很私人，快乐很具体。</p><span></span></div>
+      </div>
+    </section>
   </main>
-  <footer class="wrap"><a class="footer-brand" href="#">一口好心情<span>Made for the little joys.</span></a><p>评分来自个人手账，仅代表个人口味。<br>静态快照 · 非实时同步 · 首屏静物为创意插画，商品图片注明来源</p><a href="https://docs.qq.com/sheet/DQVVTeVF6UEdPeU5T" target="_blank" rel="noopener">查看腾讯文档</a></footer>
-  <dialog id="detail" aria-labelledby="detail-name"><div class="dialog-content"><button id="close-detail" class="close-button" aria-label="关闭饮品详情">×</button><section id="photo-gallery" class="photo-gallery" tabindex="0" aria-label="商品图片画廊，左右方向键切换图片"><div id="photo-stage" class="photo-stage"><p id="photo-status" class="photo-status" role="status"></p></div><div class="photo-toolbar"><span id="photo-counter" aria-live="polite"></span><div id="photo-controls" class="photo-controls"><button id="photo-prev" aria-label="上一张商品图片">上一张</button><button id="photo-next" aria-label="下一张商品图片">下一张</button></div></div><div id="photo-thumbnails" class="photo-thumbnails" role="group" aria-label="选择商品图片"></div><button id="photo-retry" class="photo-retry" hidden>重新加载图片</button><p id="photo-missing-reason" class="photo-missing-reason"></p><div id="photo-attribution" class="photo-attribution"><span id="photo-source-kind"></span><a id="photo-source" target="_blank" rel="noopener"></a></div></section><div class="detail-copy"><p class="eyebrow" id="detail-brand"></p><h2 id="detail-name"></h2><p class="detail-kicker">一杯被认真记录的偏爱</p><div class="detail-score"><strong id="detail-score"></strong><span>/ 5</span></div><div class="score-track" role="img" id="score-visual"><span id="score-fill"></span></div><p class="detail-note">保留原始评分，不替口味下定义。<br>这份手账里，分数就是最直接的记录。</p><a id="detail-source" target="_blank" rel="noopener">查看原始评分</a><p class="detail-meta" id="detail-meta"></p></div></div></dialog>
+  <footer class="wrap">
+    <a class="footer-brand" href="#">一口好心情<span>Made for the little joys.</span></a>
+    <p>评分来自个人手账，仅代表个人口味。<br>静态快照 · 非实时同步 · 首屏静物为创意插画，商品图片注明来源</p>
+    <a href="https://docs.qq.com/sheet/DQVVTeVF6UEdPeU5T" target="_blank" rel="noopener">查看腾讯文档</a>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-name">
+    <div class="dialog-content">
+      <button id="close-detail" class="close-button" aria-label="关闭饮品详情">×</button>
+      <section id="photo-gallery" class="photo-gallery" tabindex="0" aria-label="商品图片画廊，左右方向键切换图片">
+        <div id="photo-stage" class="photo-stage">
+          <p id="photo-status" class="photo-status" role="status"></p>
+        </div>
+        <div class="photo-toolbar">
+          <span id="photo-counter" aria-live="polite"></span>
+          <div id="photo-controls" class="photo-controls">
+            <button id="photo-prev" aria-label="上一张商品图片">上一张</button>
+            <button id="photo-next" aria-label="下一张商品图片">下一张</button>
+          </div>
+        </div>
+        <div id="photo-thumbnails" class="photo-thumbnails" role="group" aria-label="选择商品图片"></div>
+        <button id="photo-retry" class="photo-retry" hidden>重新加载图片</button>
+        <p id="photo-missing-reason" class="photo-missing-reason"></p>
+        <div id="photo-attribution" class="photo-attribution"><span id="photo-source-kind"></span><a id="photo-source" target="_blank" rel="noopener"></a></div>
+      </section>
+      <div class="detail-copy">
+        <p class="eyebrow" id="detail-brand"></p>
+        <h2 id="detail-name"></h2>
+        <p class="detail-kicker">一杯被认真记录的偏爱</p>
+        <div class="detail-score"><strong id="detail-score"></strong><span>/ 5</span></div>
+        <div class="score-track" role="img" id="score-visual"><span id="score-fill"></span></div>
+        <p class="detail-note">保留原始评分，不替口味下定义。<br>这份手账里，分数就是最直接的记录。</p>
+        <a id="detail-source" target="_blank" rel="noopener">查看原始评分</a>
+        <p class="detail-meta" id="detail-meta"></p>
+      </div>
+    </div>
+  </dialog>
   <noscript><p class="noscript">请启用 JavaScript 以查看、搜索这份饮品评分手账。<a href="https://docs.qq.com/sheet/DQVVTeVF6UEdPeU5T">也可直接查看腾讯文档。</a></p></noscript>
 </body>
 </html>

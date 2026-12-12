@@ -1,11 +1,22 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { normalize, selectEntries, randomEntry } from '../dist/data.mjs';
+import { normalize } from '../scripts/normalize.mjs';
+import { selectEntries, randomEntry } from '../dist/data.mjs';
 const raw = JSON.parse(fs.readFileSync(new URL('../sources/tencent-ratings-2026-12-03.json', import.meta.url)));
 const data = normalize(raw);
 const shipped = JSON.parse(fs.readFileSync(new URL('../dist/data.json', import.meta.url)));
 test('shipped JSON is exactly normalized source',()=>assert.deepEqual(shipped,data));
+test('snapshot date follows source retrieval date without changing ratings', () => {
+  const later = normalize({ ...raw, retrievedAt: '2026-12-12T01:02:03.000Z' });
+  assert.equal(later.snapshot, '2026-12-12');
+  assert.deepEqual(later.entries, data.entries);
+  assert.deepEqual(later.brands, data.brands);
+  assert.equal(raw.retrievedAt, '2026-12-03T06:28:35.492Z');
+  for (const retrievedAt of [undefined, '', 'not-a-date']) {
+    assert.throws(() => normalize({ ...raw, retrievedAt }), /retrievedAt/);
+  }
+});
 test('snapshot has every genuine worksheet/row and exact score', () => {
   assert.equal(data.brands.length, 14);
   assert.equal(data.entries.length, 50);

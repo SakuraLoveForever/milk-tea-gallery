@@ -1,18 +1,42 @@
-export function normalize(raw) {
-  const entries = [];
-  const brands = raw.sheets.map(sheet => {
-    const rows = sheet.rows.filter(row => row.row > 1 && typeof row.cells.find(c => c.column === 1)?.value === 'number');
-    for (const row of rows) entries.push({ id: `${sheet.id}-${row.row}`, brandId: sheet.id, brand: sheet.name, name: row.cells.find(c => c.column === 0).value, score: row.cells.find(c => c.column === 1).value, sourceRow: row.row });
-    return { id: sheet.id, name: sheet.name, count: rows.length };
-  });
-  return { source: raw.source, snapshot: '2026-12-03', brands, entries };
+export function defaultFilters() {
+  return { query: '', brand: 'all', perfect: false, sort: 'desc' };
 }
 export function selectEntries(entries, { query = '', brand = 'all', perfect = false, sort = 'desc' } = {}) {
   const term = query.trim().toLocaleLowerCase();
-  const result = entries.filter(e => (brand === 'all' || e.brandId === brand) && (!perfect || e.score === 5) && `${e.name} ${e.brand}`.toLocaleLowerCase().includes(term));
-  if (sort !== 'source') result.sort((a, b) => sort === 'asc' ? a.score - b.score : b.score - a.score);
+  const result = entries.filter(entry =>
+    (brand === 'all' || entry.brandId === brand) &&
+    (!perfect || entry.score === 5) &&
+    `${entry.name} ${entry.brand}`.toLocaleLowerCase().includes(term)
+  );
+  if (sort !== 'source') {
+    result.sort((a, b) => sort === 'asc' ? a.score - b.score : b.score - a.score);
+  }
   return result;
 }
 export function randomEntry(entries, random = Math.random) {
   return entries.length ? entries[Math.floor(random() * entries.length)] : null;
+}
+
+export function indexImages(manifest) {
+  return new Map(manifest.entries.map(entry => [entry.entryId, {
+    images: entry.images.filter(photo => photo.verified === true),
+    missingReason: entry.missingReason || ''
+  }]));
+}
+
+export function selectPhotos(resource, entryId) {
+  if (resource.status !== 'ready') {
+    return {
+      images: [],
+      message: resource.status === 'error' ? '商品图片资料加载失败' : '商品图片资料加载中',
+      missingReason: ''
+    };
+  }
+  const entry = resource.entries.get(entryId);
+  const images = entry?.images || [];
+  return {
+    images,
+    message: images.length ? '' : '商品图片待补充',
+    missingReason: images.length ? '' : (entry?.missingReason || '尚未收录经核实的对应商品图片，评分记录照常保留。')
+  };
 }

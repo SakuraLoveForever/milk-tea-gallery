@@ -1,7 +1,6 @@
 import json
-from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
-ROOT=Path(__file__).resolve().parents[1];E=ROOT/'evidence';E.mkdir(exist_ok=True)
+from support import BASE, E, ROOT, launch_browser
 DATA=json.loads((ROOT/'dist/data.json').read_text(encoding='utf-8-sig'))
 IDS=[e['id'] for e in DATA['entries'][:5]]
 # Fixture-only images. These URLs and SVGs never enter the real manifest or assets.
@@ -10,7 +9,7 @@ def photo(i,verified=True):
 MANIFEST={'entries':[{'entryId':IDS[0],'images':[],'missingReason':'Fixture: no matching image'},{'entryId':IDS[1],'images':[photo(0)]},{'entryId':IDS[2],'images':[photo(1),photo(2),photo(3),photo(4,False)]},{'entryId':IDS[3],'images':[photo(9)]},{'entryId':IDS[4],'images':[photo(10),photo(11),photo(12),photo(13)]}]}
 def run():
  with sync_playwright() as p:
-  browser=p.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',headless=True)
+  browser=launch_browser(p)
   context=browser.new_context(viewport={'width':1440,'height':1000},reduced_motion='reduce',has_touch=True)
   context.route('**/images.json',lambda r:r.fulfill(json=MANIFEST))
   broken={'value':True}
@@ -19,7 +18,8 @@ def run():
    route.fulfill(content_type='image/svg+xml',body='<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500"><rect width="400" height="500" fill="#d6dfcc"/><text x="60" y="250" font-size="24">TEST FIXTURE ONLY</text></svg>')
   context.route('**/__fixture__/**',image_route)
   page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
-  page.goto('http://127.0.0.1:4173');expect(page.locator('.drink-card')).to_have_count(50)
+  page.goto(BASE);expect(page.locator('.drink-card')).to_have_count(50)
+  expect(page.locator('.image-count')).to_have_count(4)
   card=lambda i:page.locator(f'.drink-card[data-id="{IDS[i]}"]')
   expect(card(0).locator('.photo-missing')).to_have_text('商品图片待补充')
   expect(card(1).locator('.image-count')).to_have_text('1 张图片')
@@ -62,12 +62,14 @@ def run():
   page.keyboard.press('Escape');page.set_viewport_size({'width':1440,'height':1000});card(2).click()
   expect(page.locator('#photo-status')).not_to_be_visible()
   page.screenshot(path=str(E/'image-gallery-fixture-desktop.png'));page.keyboard.press('Escape')
+  context.close()
   # Manifest network errors must preserve ratings, expose an explicit retry, and recover.
   failure=browser.new_page(reduced_motion='reduce');failure.route('**/images.json',lambda r:r.fulfill(status=503,body='fixture unavailable'))
-  failure.goto('http://127.0.0.1:4173');expect(failure.locator('.drink-card')).to_have_count(50)
+  failure.goto(BASE);expect(failure.locator('.drink-card')).to_have_count(50)
   expect(failure.locator('#images-error')).to_be_visible();failure.unroute('**/images.json')
   failure.route('**/images.json',lambda r:r.fulfill(json=MANIFEST));failure.locator('#images-retry').click()
   expect(failure.locator('#images-error')).not_to_be_visible();expect(failure.locator('.image-count')).to_have_count(4)
+  failure.close()
   assert not errors,errors
   browser.close();print('PASS image gallery: 0/1/3/4 verified images, cover counts, source, keyboard/touch, rapid switch, load failure/retry, manifest failure/retry, mobile, reduced motion; fixture-only evidence')
 if __name__=='__main__':run()
