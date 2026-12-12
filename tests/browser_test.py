@@ -36,8 +36,11 @@ def run():
     assert page.locator('#detail-name').inner_text() in [e['name'] for e in expected]
     page.keyboard.press('Escape'); expect(page.locator('dialog')).not_to_be_visible()
     expect(page.locator('#random')).to_be_focused()
-    page.locator('#search').fill('不存在的饮品'); expect(page.locator('#empty')).to_be_visible()
-    page.locator('#reset').click()
+    for reset in ['#reset', '#empty-reset']:
+      page.locator('#search').fill('不存在的饮品'); expect(page.locator('#empty')).to_be_visible()
+      page.locator(reset).press('Enter')
+      expect(page.locator('#all-mode')).to_be_focused()
+      expect(page.locator('#all-mode')).to_be_in_viewport()
     for sort in ['asc','desc','source']:
       page.locator('#sort').select_option(sort)
       actual=page.locator('.drink-card').evaluate_all('(els)=>els.map(e=>e.dataset.id)')
