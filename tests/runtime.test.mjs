@@ -54,7 +54,7 @@ test('ready resources expose genuine image counts and original missing reasons',
       assert.equal(view.missingReason, original.missingReason);
     }
   }
-  assert.equal(total, 97);
+  assert.equal(total, 117);
   assert.match(selectPhotos(resource, 'not-in-manifest').missingReason, /尚未收录/);
 });
 

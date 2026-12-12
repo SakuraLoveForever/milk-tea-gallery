@@ -1,0 +1,367 @@
+{
+  "checkedAt": "2026-12-12",
+  "baseline": "738758e6e8a749f60ff772f93cf2f20796bc19a9",
+  "policy": "人工核实同款与来源；保留原件，20张增补；未操作小程序或Computer Use；套餐整图只计1张，不以重复杯体或改尺寸凑数。",
+  "additions": [
+    {
+      "entryId": "we2nt8-2",
+      "image": {
+        "sourcePage": "https://mp.weixin.qq.com/s?__biz=MzA5NzA5NDEyMw==&mid=2653042082&idx=2&sn=777d87aa5df1aa7d0b8dd5d93278b83d&chksm=8b708526bc070c30ac47fbf9d7ceeb78e80dbf259d83c21ab8932fe7a23cad2d9d621be5351f&scene=27",
+        "originalUrl": "https://mmbiz.qpic.cn/mmbiz_jpg/z1dQTXOQyo5EJvyXfaLibjM2stbvDCdj9u58ibRxrlrFSNgwpQeVq62wmib7KYVuKTf7f1OvViaBTJbHUdKt0Dxj1Q/640?wx_fmt=jpeg",
+        "sourceKind": "media",
+        "sourceTitle": "集美文旅 · 探店厦门｜1号综合仙草冻（摄影：玥不吃）",
+        "matchedProduct": "1号综合仙草冻",
+        "alt": "森山仙草1号综合仙草冻，木托盘上整碗红豆、芋泥和三色圆",
+        "localPath": "assets/drinks/online-round3/we2nt8-2-sj13.jpg",
+        "verified": true,
+        "width": 1080,
+        "height": 720,
+        "verificationNote": "集美文旅转载探店厦门，摄影：玥不吃。正文第03节“综合仙草冻”特指1号综合，列有芋头、红豆、三色圆和仙草冻，与品牌官网1号综合菜单相符。不是第04节的热饮。章节内第1张照片，未加奶。"
+      },
+      "proof": "集美文旅转载探店厦门，摄影：玥不吃。正文第03节“综合仙草冻”特指1号综合，列有芋头、红豆、三色圆和仙草冻，与品牌官网1号综合菜单相符。不是第04节的热饮。章节内第1张照片，未加奶。",
+      "sha256": "0ecbe0dcb1cbcf9f863a6a0673a7725dd80fa78cbc5bbc8f6c92547b695b18f7"
+    },
+    {
+      "entryId": "we2nt8-2",
+      "image": {
+        "sourcePage": "http://xmssxc.com/goods.html",
+        "originalUrl": "http://xmssxc.com/upload/201505/25/201505251750469874.jpg",
+        "sourceKind": "official",
+        "sourceTitle": "森山仙草官网 · 手工仙草系列｜1号综合仙草冻",
+        "matchedProduct": "1号综合仙草冻",
+        "alt": "森山仙草官网展示的1号综合仙草冻，红豆与仙草冻近景",
+        "localPath": "assets/drinks/online-round3/we2nt8-2-sen1.jpg",
+        "verified": true,
+        "width": 1920,
+        "height": 1281,
+        "verificationNote": "菜单大图 background 与精确冠名位于同一 a 元素。第二张640像素轮播图为同一张的缩图，不计入。"
+      },
+      "proof": "菜单大图 background 与精确冠名位于同一 a 元素。第二张640像素轮播图为同一张的缩图，不计入。",
+      "sha256": "e15cbabfdae4444af2d6b36273b9897dc98adec8983187693eb7cb24675de767"
+    },
+    {
+      "entryId": "we2nt8-2",
+      "image": {
+        "sourcePage": "https://mp.weixin.qq.com/s?__biz=MzA5NzA5NDEyMw==&mid=2653042082&idx=2&sn=777d87aa5df1aa7d0b8dd5d93278b83d&chksm=8b708526bc070c30ac47fbf9d7ceeb78e80dbf259d83c21ab8932fe7a23cad2d9d621be5351f&scene=27",
+        "originalUrl": "https://mmbiz.qpic.cn/mmbiz_jpg/z1dQTXOQyo5EJvyXfaLibjM2stbvDCdj90zM3ibam9QyvAfQmSiaib0s2Twl0V9Gl4bkazq96wKwEqOfm9xpnvvY3Q/640?wx_fmt=jpeg",
+        "sourceKind": "media",
+        "sourceTitle": "集美文旅 · 探店厦门｜淋奶后实拍（摄影：玥不吃）",
+        "matchedProduct": "1号综合仙草冻",
+        "alt": "森山仙草1号综合仙草冻，淋奶后可见红豆、芋头和珍珠",
+        "localPath": "assets/drinks/online-round3/we2nt8-2-sj14.jpg",
+        "verified": true,
+        "width": 1080,
+        "height": 720,
+        "verificationNote": "集美文旅转载探店厦门，摄影：玥不吃。正文第03节“综合仙草冻”特指1号综合，列有芋头、红豆、三色圆和仙草冻，与品牌官网1号综合菜单相符。不是第04节的热饮。章节内第2张照片，已加奶且角度不同。"
+      },
+      "proof": "集美文旅转载探店厦门，摄影：玥不吃。正文第03节“综合仙草冻”特指1号综合，列有芋头、红豆、三色圆和仙草冻，与品牌官网1号综合菜单相符。不是第04节的热饮。章节内第2张照片，已加奶且角度不同。",
+      "sha256": "be3717d095345aa373e0ed061aaeaaef53bd061515ed8953eb451824fe997754"
+    },
+    {
+      "entryId": "oh4026-2",
+      "image": {
+        "sourcePage": "https://post.smzdm.com/talk/p/aevzve6q",
+        "originalUrl": "https://a.zdmimg.com/202307/21/64ba3d297ad818996.jpg_e680.jpg",
+        "sourceKind": "user",
+        "sourceTitle": "什么值得买 · 小潭总｜夏日冷饮——喜茶多肉青提（正面）",
+        "matchedProduct": "多肉青提",
+        "alt": "喜茶多肉青提，饮品正面，手持透明杯和喜茶标志",
+        "localPath": "assets/drinks/online-round3/oh4026-2-grs2.jpg",
+        "verified": true,
+        "width": 680,
+        "height": 907,
+        "verificationNote": "同名晒单，图组第2张贴纸明确写多肉青提，保留原图组第3张。饮品正面，手持透明杯和喜茶标志。未收录含取餐号的第2张。"
+      },
+      "proof": "同名晒单，图组第2张贴纸明确写多肉青提，保留原图组第3张。饮品正面，手持透明杯和喜茶标志。未收录含取餐号的第2张。",
+      "sha256": "8da911356b2f806f3f9d74f201a327408cfdb99ec3fc8210da26e552056f87bc"
+    },
+    {
+      "entryId": "oh4026-2",
+      "image": {
+        "sourcePage": "https://post.smzdm.com/talk/p/aevzve6q",
+        "originalUrl": "https://a.zdmimg.com/202307/21/64ba3d29d19a28996.jpg_e680.jpg",
+        "sourceKind": "user",
+        "sourceTitle": "什么值得买 · 小潭总｜夏日冷饮——喜茶多肉青提（俯视）",
+        "matchedProduct": "多肉青提",
+        "alt": "喜茶多肉青提，杯顶俯拍，可见绿色冰沙和吸管",
+        "localPath": "assets/drinks/online-round3/oh4026-2-grs3.jpg",
+        "verified": true,
+        "width": 680,
+        "height": 907,
+        "verificationNote": "同名晒单，图组第2张贴纸明确写多肉青提，保留原图组第4张。杯顶俯拍，可见绿色冰沙和吸管。未收录含取餐号的第2张。"
+      },
+      "proof": "同名晒单，图组第2张贴纸明确写多肉青提，保留原图组第4张。杯顶俯拍，可见绿色冰沙和吸管。未收录含取餐号的第2张。",
+      "sha256": "5acda829b9937f6b0a6795bb8f6028550c88414721a938b4f90ae12cf29960c2"
+    },
+    {
+      "entryId": "ijhxkf-3",
+      "image": {
+        "sourcePage": "http://www.cuichunfeng.com/chunfenghaocha/",
+        "originalUrl": "https://24941501.s21i.faiusr.com/2/ABUIABACGAAg8NqVmgYoiYOYzwEw4AM44AM.jpg",
+        "sourceKind": "official",
+        "sourceTitle": "萃春疯官网 · 春疯好茶｜春疯奶绿（珍珠配料）",
+        "matchedProduct": "春疯奶绿",
+        "alt": "萃春疯春疯奶绿，杯面可见珍珠，杯身印有品牌字样",
+        "localPath": "assets/drinks/online-round3/ijhxkf-3-green.jpg",
+        "verified": true,
+        "width": 480,
+        "height": 480,
+        "verificationNote": "官网产品页 module1648 标题春疯奶绿 700ml，中心横坐标721；同中心的 module1521（左481、宽480）有茉莉绿茶和奶味介绍，商品图取其 prop5.bgEffect.packBg.p。商品资料说明可选珍珠或椰果。"
+      },
+      "proof": "官网产品页 module1648 标题春疯奶绿 700ml，中心横坐标721；同中心的 module1521（左481、宽480）有茉莉绿茶和奶味介绍，商品图取其 prop5.bgEffect.packBg.p。商品资料说明可选珍珠或椰果。",
+      "sha256": "a6f24ea83b48227f4f94f027ef846ea1d4487d6fda2f718cfdc101f01aa5af38"
+    },
+    {
+      "entryId": "m0huqo-13",
+      "image": {
+        "sourcePage": "https://www.sohu.com/a/910255399_122263521",
+        "originalUrl": "https://q0.itc.cn/q_70/images03/20250703/f70d4f898745426c881a57274e70d71f.jpeg",
+        "sourceKind": "media",
+        "sourceTitle": "搜狐·小饭说事：蓝莓果粒茶实拍（媒体转引）",
+        "matchedProduct": "蓝莓果粒茶",
+        "alt": "蜜雪冰城蓝莓果粒茶户外手持实拍，杯身城市图案、紫红茶汤",
+        "width": 1047,
+        "height": 1397,
+        "localPath": "assets/drinks/online-round3/m0huqo-13-blue.jpg",
+        "verified": true,
+        "verificationNote": "正文03小节蓝莓果粒茶对应图片；原图实际查看为蜜雪冰城城市杯实拍，与现有目录图、香港菜单图完全不同。页面末尾称部分图来自小红薯，保守分类media。"
+      },
+      "proof": "正文03小节蓝莓果粒茶对应图片；原图实际查看为蜜雪冰城城市杯实拍，与现有目录图、香港菜单图完全不同。页面末尾称部分图来自小红薯，保守分类media。",
+      "sha256": "24009f35f3504715350f8446051124100f43b1784c508ea8b95e7c1ffacb3073"
+    },
+    {
+      "entryId": "hc71dd-4",
+      "image": {
+        "sourcePage": "https://www.sina.cn/news/detail/5320211716900016.html",
+        "originalUrl": "https://wx4.sinaimg.cn/middle/4b287cf6gy1if2az7kxl3j213z1hc7wh.jpg",
+        "sourceKind": "user",
+        "sourceTitle": "婷音小札：全冰去水抹茶丝绒拿铁实拍（新浪微博）",
+        "matchedProduct": "抹茶丝绒拿铁",
+        "alt": "瑞幸抹茶丝绒拿铁实拍，绿色抹茶与白色奶层、透明拱盖",
+        "width": 517,
+        "height": 690,
+        "localPath": "assets/drinks/online-round3/hc71dd-4-matcha.jpg",
+        "verified": true,
+        "verificationNote": "新浪正文作者婷音小札、明确写抹茶丝绒拿铁，图8为原图；已下载查看杯身瑞幸小鹿与袋子logo，无个人订单信息。与现有白底目录图、值得买测评图不同。"
+      },
+      "proof": "新浪正文作者婷音小札、明确写抹茶丝绒拿铁，图8为原图；已下载查看杯身瑞幸小鹿与袋子logo，无个人订单信息。与现有白底目录图、值得买测评图不同。",
+      "sha256": "7fbbe156b6ae1ebac9a9f53718413fc675e3882a1a826dc9f01def87f2224a57"
+    },
+    {
+      "entryId": "m0huqo-4",
+      "image": {
+        "sourcePage": "https://www.sina.cn/news/detail/5345708132794989.html",
+        "originalUrl": "https://wx4.sinaimg.cn/middle/006Zj8CTgy1ihbn72fju7j32dc35s7wj.jpg",
+        "sourceKind": "user",
+        "sourceTitle": "梅梅霉霉_：蜜雪冰城芝士葡萄实拍（新浪微博）",
+        "matchedProduct": "芝士葡萄",
+        "alt": "蜜雪冰城芝士葡萄桌面实拍，紫色果茶上是白色奶盖",
+        "width": 518,
+        "height": 690,
+        "localPath": "assets/drinks/online-round3/m0huqo-4-grapeuser.jpg",
+        "verified": true,
+        "verificationNote": "源网页标题和作者正文均点名蜜雪冰城芝士葡萄，页面图片对应；实际查看蜜雪冰城竖排杯身、紫色果肉茶和白色奶盖，无个人订单信息；不同于原有目录图、FoodLine展示图。"
+      },
+      "proof": "源网页标题和作者正文均点名蜜雪冰城芝士葡萄，页面图片对应；实际查看蜜雪冰城竖排杯身、紫色果肉茶和白色奶盖，无个人订单信息；不同于原有目录图、FoodLine展示图。",
+      "sha256": "fe390775f1d6433a3351034f07211d6ba0e030296df326f66ec6c0ded095daa2"
+    },
+    {
+      "entryId": "m0huqo-8",
+      "image": {
+        "sourcePage": "https://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_4381101856725265544",
+        "originalUrl": "https://pic.rmb.bdstatic.com/bjh/240822/a61c3626295570ea61743c49e9427957429.jpeg",
+        "sourceKind": "user",
+        "sourceTitle": "三仔美食日记：蜜桃甘露实拍，桃奶层与芒果粒近景",
+        "matchedProduct": "蜜桃甘露",
+        "alt": "蜜雪冰城蜜桃甘露杯身近景，白桃奶层与底部黄色芒果颗粒",
+        "width": 3024,
+        "height": 4032,
+        "localPath": "assets/drinks/online-round3/m0huqo-8-peach2.jpg",
+        "verified": true,
+        "verificationNote": "源网页title是蜜雪新品！！喝上了！蜜桃甘露，嵌入JSON content.data图片original.url含相同原图URL。实际查看无订单二维码/手机号，是另一篇正文中的蜜桃甘露实拍近景；不使用同作者另一篇含手机号的图。不编辑原图，区别于两张既有目录图。"
+      },
+      "proof": "源网页title是蜜雪新品！！喝上了！蜜桃甘露，嵌入JSON content.data图片original.url含相同原图URL。实际查看无订单二维码/手机号，是另一篇正文中的蜜桃甘露实拍近景；不使用同作者另一篇含手机号的图。不编辑原图，区别于两张既有目录图。",
+      "sha256": "54eba110a0321c70fde11583cb7b40fff41a3a770b762de843ba2c97ab9eca8b"
+    },
+    {
+      "entryId": "m0huqo-6",
+      "image": {
+        "sourcePage": "https://www.sina.cn/news/detail/5182492392557843.html",
+        "originalUrl": "https://wx3.sinaimg.cn/middle/006UvFHEgy1i2uy4p3mtej32dc35sx6p.jpg",
+        "sourceKind": "user",
+        "sourceTitle": "寒念初：蜜雪冰城青提肉多多实拍（新浪微博）",
+        "matchedProduct": "青提肉多多",
+        "alt": "蜜雪冰城青提肉多多实拍，雪王透明杯、绿色青提茶与果粒",
+        "width": 518,
+        "height": 690,
+        "localPath": "assets/drinks/online-round3/m0huqo-6-qingti-user.jpg",
+        "verified": true,
+        "verificationNote": "源网页正文明确写蜜雪冰城新品青提肉多多，图文一一对应；已查看真实桌面杯子，区别白底目录图。角落标签只露部分条码，没有手机号或个人信息。无AI标识。"
+      },
+      "proof": "源网页正文明确写蜜雪冰城新品青提肉多多，图文一一对应；已查看真实桌面杯子，区别白底目录图。角落标签只露部分条码，没有手机号或个人信息。无AI标识。",
+      "sha256": "d6979854bc5cf16484bd2c1051d3036491c6761ef8a4e395401fab7dd2643720"
+    },
+    {
+      "entryId": "m0huqo-2",
+      "image": {
+        "sourcePage": "https://www.sohu.com/a/474465127_121119287",
+        "originalUrl": "https://p5.itc.cn/q_70/images03/20210628/c05180120de148dfb4d4b85b9406f269.png",
+        "sourceKind": "media",
+        "sourceTitle": "搜狐·每日变美小技巧：雪王大圣代草莓用户实拍（媒体转引）",
+        "matchedProduct": "雪王大圣代（草莓）",
+        "alt": "蜜雪冰城草莓雪王大圣代实拍拼图，杯身商品标签与草莓果粒近景",
+        "width": 1080,
+        "height": 594,
+        "localPath": "assets/drinks/online-round3/m0huqo-2-sundae-shot.png",
+        "verified": true,
+        "verificationNote": "来源正文草莓圣代小节第35号图片、credit Claire~和今天吃饭了吗；原图实际查看，左杯标签写雪王大圣代草莓，右为草莓果粒近景。无手机号/个人信息；整个原始拼图只计1张，不拆分，不编辑。区别已有白底目录和Wikimedia实拍。"
+      },
+      "proof": "来源正文草莓圣代小节第35号图片、credit Claire~和今天吃饭了吗；原图实际查看，左杯标签写雪王大圣代草莓，右为草莓果粒近景。无手机号/个人信息；整个原始拼图只计1张，不拆分，不编辑。区别已有白底目录和Wikimedia实拍。",
+      "sha256": "c5b3c078db0a260cbd65e89032c9297735d5777c728f6276dc2780a3d9f6ba00"
+    },
+    {
+      "entryId": "m0huqo-12",
+      "image": {
+        "sourcePage": "https://www.smzdm.com/p/152269010/",
+        "originalUrl": "https://y.zdmimg.com/202506/29/6860c7e8214039337.jpg_a640.jpg",
+        "sourceKind": "media",
+        "sourceTitle": "什么值得买：蜜雪冰城桃葡新甜蜜双杯套餐图（媒体收录，非亲自截屏）",
+        "matchedProduct": "桃葡新甜蜜",
+        "alt": "蜜雪冰城桃葡新甜蜜双杯套餐商品页截图（媒体收录，非亲自截屏），整图计1张",
+        "width": 600,
+        "height": 590,
+        "localPath": "assets/drinks/online-round3/m0huqo-12-taopu.jpg",
+        "verified": true,
+        "verificationNote": "本机Chrome成功打开该页HTTP200，标题、购买步骤和img alt均逐项写蜜雪冰城 桃葡新甜蜜2杯（京东闪送），该图即主商品图。页面HTML保存taopu-browser.html。截图显示原商品画廊UI，无法证明是官方小程序，本例按媒体转引京东套餐图标注。完整双杯图只计一张，不拆算。"
+      },
+      "proof": "本机Chrome成功打开该页HTTP200，标题、购买步骤和img alt均逐项写蜜雪冰城 桃葡新甜蜜2杯（京东闪送），该图即主商品图。页面HTML保存taopu-browser.html。截图显示原商品画廊UI，无法证明是官方小程序，本例按媒体转引京东套餐图标注。完整双杯图只计一张，不拆算。",
+      "sha256": "a2c100b1a7420789ca8f11fb35fb50b8895407c17e2fc8fca047034146e59d4f"
+    },
+    {
+      "entryId": "in2hm0-2",
+      "image": {
+        "sourcePage": "https://www.sina.cn/news/detail/5315138875822215.html",
+        "originalUrl": "https://wx1.sinaimg.cn/large/00762AZ4gy1ielxufyfpuj32bc334qv9.jpg",
+        "sourceTitle": "茶百道官方微博：西瓜啵啵与超级大瓜夏日同框海报",
+        "sourceKind": "official",
+        "matchedProduct": "西瓜啵啵",
+        "alt": "茶百道西瓜啵啵商品海报，左侧高杯为西瓜啵啵，右侧为超级大瓜",
+        "width": 3000,
+        "height": 4000,
+        "localPath": "assets/drinks/online-round3/in2hm0-2-chapanda-3.jpg",
+        "verified": true,
+        "verificationNote": "来源页显示茶百道ChaPanda认证官方微博，正文明确三款饮品；实际下载图左侧红色高杯旁写西瓜啵啵，右侧粉色杯写超级大瓜，不把右杯称作本款。独立摄影构图，非已有目录图或官网旧包装图。"
+      },
+      "proof": "来源页显示茶百道ChaPanda认证官方微博，正文明确三款饮品；实际下载图左侧红色高杯旁写西瓜啵啵，右侧粉色杯写超级大瓜，不把右杯称作本款。独立摄影构图，非已有目录图或官网旧包装图。",
+      "sha256": "2c6eff407849f8d3e8e58deeb34e769965f065b38e307a0b2b2fbfb8eb3ebbd2"
+    },
+    {
+      "entryId": "k7qook-2",
+      "image": {
+        "sourcePage": "https://www.sina.cn/news/detail/5316946650469470.html",
+        "originalUrl": "https://wx3.sinaimg.cn/large/007LedbSgy1iervy9utlzj30u0140n1j.jpg",
+        "sourceTitle": "小萱爱吃车厘子：沪上阿姨西瓜椰椰实拍",
+        "sourceKind": "user",
+        "matchedProduct": "西瓜椰椰",
+        "alt": "沪上阿姨西瓜椰椰用户实拍，粉色果椰饮配品牌联名杯套",
+        "width": 1080,
+        "height": 1440,
+        "localPath": "assets/drinks/online-round3/k7qook-2-aunt-user.jpg",
+        "verified": true,
+        "verificationNote": "来源文精确标沪上阿姨、西瓜椰椰；图片显示粉色西瓜椰乳杯及沪上阿姨品牌杯套，未包含订单或个人取餐信息；与目录白底图和旧广告海报构图完全不同。"
+      },
+      "proof": "来源文精确标沪上阿姨、西瓜椰椰；图片显示粉色西瓜椰乳杯及沪上阿姨品牌杯套，未包含订单或个人取餐信息；与目录白底图和旧广告海报构图完全不同。",
+      "sha256": "68baaf037dbe5d09d74d2e52bca3bc6ad26116c54b91c8744d69c04a9b75f49e"
+    },
+    {
+      "entryId": "BB08J2-11",
+      "image": {
+        "sourcePage": "https://socialbeta.com/campaign/21345",
+        "originalUrl": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/198246-1718338145.jpg",
+        "sourceTitle": "SocialBeta：益禾堂×王者荣耀荣耀之章联名商品海报",
+        "sourceKind": "media",
+        "matchedProduct": "蜜桃摇摇奶砖",
+        "alt": "益禾堂王者荣耀联名海报，中间右下杯为蜜桃摇摇奶砖",
+        "width": 3600,
+        "height": 1600,
+        "localPath": "assets/drinks/online-round3/BB08J2-11-social-2.jpg",
+        "verified": true,
+        "verificationNote": "来源报道明确列四款联动饮品，页面包含本图；实际原图中间右下杯旁明确标蜜桃摇摇奶砖，益禾堂及王者荣耀标志清楚；左右部分同时展示周边，非小程序截图。与已有用户手持杯实拍及目录的单图不同。"
+      },
+      "proof": "来源报道明确列四款联动饮品，页面包含本图；实际原图中间右下杯旁明确标蜜桃摇摇奶砖，益禾堂及王者荣耀标志清楚；左右部分同时展示周边，非小程序截图。与已有用户手持杯实拍及目录的单图不同。",
+      "sha256": "5f970a0587111d543a244e1b34dbee572dd7a14239b847d4237410aee910168a"
+    },
+    {
+      "entryId": "k7qook-3",
+      "image": {
+        "sourcePage": "https://www.sohu.com/a/336087458_164916",
+        "originalUrl": "https://5b0988e595225.cdn.sohucs.com/images/20190824/90e2333510044485a904a659a53f0cc7.jpeg",
+        "sourceTitle": "祁门人：沪上阿姨旧版「椰果经典奶茶」商品报道",
+        "sourceKind": "media",
+        "matchedProduct": "椰果奶茶",
+        "alt": "沪上阿姨椰果奶茶旧版商品宣传图，配文椰果经典奶茶",
+        "width": 1080,
+        "height": 677,
+        "localPath": "assets/drinks/online-round3/k7qook-3-im35-6.jpg",
+        "verified": true,
+        "verificationNote": "2019-08-24搜狐门店报道，正文明确经典款椰果奶茶，下载图印沪上阿姨及椰果经典奶茶；非沪咖或轻享副牌，使用旧包装。来源HTML中的img标签和image URL数据均精确包含90e2333510044485a904a659a53f0cc7，原图1080x677。未修改或裁切。"
+      },
+      "proof": "2019-08-24搜狐门店报道，正文明确经典款椰果奶茶，下载图印沪上阿姨及椰果经典奶茶；非沪咖或轻享副牌，使用旧包装。来源HTML中的img标签和image URL数据均精确包含90e2333510044485a904a659a53f0cc7，原图1080x677。未修改或裁切。",
+      "sha256": "ab35e5d93ba05fa69317de2e54fe33213598c7439c79779796c505d6c6f0c71d"
+    },
+    {
+      "entryId": "pd538k-2",
+      "image": {
+        "sourcePage": "https://www.klfspp.com/prdIntro.html?type=1",
+        "originalUrl": "https://www.klfspp.com/images/product/intro/四季果茶-杨枝甘露.png",
+        "sourceKind": "official",
+        "sourceTitle": "快乐番薯官网中文产品介绍：杨枝甘露",
+        "matchedProduct": "杨枝甘露",
+        "alt": "快乐番薯官网杨枝甘露商品图，倾斜杯身与芒果椰奶分层",
+        "localPath": "assets/drinks/online-round3/pd538k-2-happy-pomelo.png",
+        "verified": true,
+        "width": 350,
+        "height": 500,
+        "verificationNote": "官网中文产品页同一div的img原始路径和p.prdTitle杨枝甘露对应；已打开350x500原图并对比现有目录图、官网英文图。杯型倾斜，芒果果粒及椰奶混层形态不同，非现有两图换尺寸或裁切。不称为小程序截图。"
+      },
+      "proof": "官网中文产品页同一div的img原始路径和p.prdTitle杨枝甘露对应；已打开350x500原图并对比现有目录图、官网英文图。杯型倾斜，芒果果粒及椰奶混层形态不同，非现有两图换尺寸或裁切。不称为小程序截图。",
+      "sha256": "fae9998b90d7417cafa8b13f49ce54a0bfb3b3e20246d80da4195500b642c233"
+    },
+    {
+      "entryId": "mwc4yb-2",
+      "image": {
+        "sourcePage": "https://www.sandundermyfeet.com/2019/08/coco-fresh-tea-juice-w-city-center-bgc.html",
+        "originalUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY7ZRH_L-6-oR8fX7k-Rz2pLO82AVT3NeszRqpYpbVRP_v-SZs5olmzUFaxYKyV_6i_gYAbD_vVw0qIyvr4fl3r1f5uedXi3TODXiUkmbk6ybWvygYfwovQhyphenhyphen2jQGdtLF-J-CBUmKhO9E/s1600/coco+%25281%2529.jpg",
+        "sourceKind": "user",
+        "sourceTitle": "Sand Under My Feet：CoCo Milk Tea 原味奶茶实拍（菲律宾BGC门店）",
+        "matchedProduct": "CoCo奶茶",
+        "alt": "CoCo原味奶茶木桌实拍，菲律宾BGC门店版本",
+        "localPath": "assets/drinks/online-round3/mwc4yb-2-coco-original-1.jpg",
+        "verified": true,
+        "width": 1194,
+        "height": 1600,
+        "verificationNote": "原文 Coco Milk Tea – original milk tea flavor 小节紧邻两张照片，无珍珠和其他加料；两图分别木桌前景和办公桌，杯身CoCo标志清晰、未见订单隐私，不是同图调色/裁切。仅标作菲律宾地区同名版本，未独立验证与国内配方一致。"
+      },
+      "proof": "原文 Coco Milk Tea – original milk tea flavor 小节紧邻两张照片，无珍珠和其他加料；两图分别木桌前景和办公桌，杯身CoCo标志清晰、未见订单隐私，不是同图调色/裁切。仅标作菲律宾地区同名版本，未独立验证与国内配方一致。",
+      "sha256": "ab9e9dac4f626bb9d8e5e7ce44cc5813dcb3d7680138d569828544469e05b4d1"
+    },
+    {
+      "entryId": "mwc4yb-2",
+      "image": {
+        "sourcePage": "https://www.sandundermyfeet.com/2019/08/coco-fresh-tea-juice-w-city-center-bgc.html",
+        "originalUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0kUxKwnVO9gczWnkIGbCxPL1s6S7sO5kZY43eghmBYfUekX8DftjUHD_jUodp6BwqKgfdN8JMtliak5LSoEO_1Jn6yJFQzRHcZTfTj1r9FK9VCc3RGyUrgwcCE9ivKoHYzsDkvAHhrZI/s1600/coco+%252823%2529.jpg",
+        "sourceKind": "user",
+        "sourceTitle": "Sand Under My Feet：CoCo Milk Tea 原味奶茶实拍（菲律宾BGC门店）",
+        "matchedProduct": "CoCo奶茶",
+        "alt": "CoCo原味奶茶办公桌实拍，菲律宾BGC门店版本",
+        "localPath": "assets/drinks/online-round3/mwc4yb-2-coco-original-2.jpg",
+        "verified": true,
+        "width": 900,
+        "height": 1600,
+        "verificationNote": "原文 Coco Milk Tea – original milk tea flavor 小节紧邻两张照片，无珍珠和其他加料；两图分别木桌前景和办公桌，杯身CoCo标志清晰、未见订单隐私，不是同图调色/裁切。仅标作菲律宾地区同名版本，未独立验证与国内配方一致。"
+      },
+      "proof": "原文 Coco Milk Tea – original milk tea flavor 小节紧邻两张照片，无珍珠和其他加料；两图分别木桌前景和办公桌，杯身CoCo标志清晰、未见订单隐私，不是同图调色/裁切。仅标作菲律宾地区同名版本，未独立验证与国内配方一致。",
+      "sha256": "da358c35e334d69547ea4c6099942c67b87991726e497b169bcd13ff24edb8a6"
+    }
+  ]
+}
